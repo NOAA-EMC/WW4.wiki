@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
 </p>
 
 # Contributing to WW4
 
-**NOTE: This CONTRIBUTING.md is for software contributions. You do not need to follow the Developer's Certificate of Origin (DCO) process for commenting on documentation, such as CONTRIBUTING.md, INTENT.md, etc. or for submitting issues.**
+**NOTE: This CONTRIBUTING page is for software contributions. You do not need to follow the Developer's Certificate of Origin (DCO) process for commenting on documentation, such as CONTRIBUTING, About, etc. or for submitting issues.**
 
 Thanks for for your interest in using or contributing to WAVEWATCH IV (WW4) and its documentation! This page addresses the following topics.
 
@@ -17,17 +17,17 @@ Thanks for for your interest in using or contributing to WAVEWATCH IV (WW4) and 
 
 ### 1. Introduction
 
-The code manager for WW4 will only accept contributions using the Developer's Certificate of Origin 1.1 located at [developercertificate.org](https://developercertificate.org) ("DCO"). The DCO is a legally binding statement asserting that you are the creator of your contribution, or that you otherwise have the authority to distribute the contribution, and that you are intentionally making the contribution available under the WW4 licence in the [LICENSE.md](./LICENS) file.
+The code manager for WW4 will only accept contributions using the Developer's Certificate of Origin 1.1 located at [developercertificate.org](https://developercertificate.org) ("DCO"). The DCO is a legally binding statement asserting that you are the creator of your contribution, or that you otherwise have the authority to distribute the contribution, and that you are intentionally making the contribution available under the WW4 licence in the [LICENSE](https://github.com/NOAA-EMC/WW4/LICENSE.md) file.
 
 ### 2. Developer Certificate of Origin Process
 
-Before submitting contributing code to this repository for the first time, you'll need to sign a Developer Certificate of Origin (DCO) (see below). To agree to the DCO, add your name and email address to the [CONTRIBUTORS.md](./CONTRIBUTORS.md) file. At a high level, adding your information to this file tells us that you have the right to submit the work you're contributing and indicates that you consent to our treating the contribution in a way consistent with the license associated with WW4 (as described in [LICENSE.md](./LICENSE.md)).
+Before submitting contributing code to this repository for the first time, you'll need to sign a Developer Certificate of Origin (DCO) (see below). To agree to the DCO, add your name and email address to the [CONTRIBUTORS](https://github.com/NOAA-EMC/WW4/CONTRIBUTORS.md) file. At a high level, adding your information to this file tells us that you have the right to submit the work you're contributing and indicates that you consent to our treating the contribution in a way consistent with the license associated with WW4 (as described in [LICENSE](https://github.com/NOAA-EMC/WW4/LICENSE.md)).
 
 ### 3. Important Points
 
 Pseudonymous or anonymous contributions are permissible, but you must be reachable at the email address provided in the Signed-off-by line.
 
-If your contribution is significant, you are also welcome to add your name and copyright date to the source file header,and in the [CONTRIBUTORS.md](https://github.com/NOAA-EMC/WW4/CONTRIBUTORS.md) file in the main directory of the repository.
+If your contribution is significant, you are also welcome to add your name and copyright date to the source file header,and in the [CONTRIBUTORS](https://github.com/NOAA-EMC/WW4/CONTRIBUTORS.md) file in the main directory of the repository.
 
 U.S. Federal law prevents the government from accepting gratuitous services unless certain conditions are met. By submitting a pull request, you acknowledge that your services are offered without expectation of payment and that you expressly waive any future pay claims against the U.S. Federal government related to your contribution.
 
@@ -78,7 +78,7 @@ By making a contribution to this project, I certify that:
 
 ## B: Getting Started
 
-Before you can contribute to WW4, you might want to try and run the model. If you have never done that yet, please visit the [Quick Start Guide](Quick-Start-for-Users.md), and have some fun!
+Before you can contribute to WW4, you might want to try and run the model. If you have never done that yet, please visit the [Quick Start Guide](Quick-Start-for-Users), and have some fun!
 
 ## C: Submitting an Issue
 
@@ -172,9 +172,9 @@ Finally you want to kep your `fork` on GitHub up to date with the authoratative 
 Once you have created your feature or bugfix branch as described above, a typical development cycle looks as follows. Always make sure you work from the directories associated with the branch you are working in (in your local `cloned` repository).
 
  * Work, Work , Work ….
-    - Make sure you incorporate [Coding Standards](./Coding-Standards.md) and [Documentation Standards](./Documentation-Standards.md), and set up the appropriate [Automated Testing](Automated-Testing.md) for your contributions. 
+    - Make sure you incorporate [Coding Standards](Coding-Standards) and [Documentation Standards](Documentation-Standards), and set up the appropriate [Automated Testing](Automated-Testing) for your contributions. 
 
-   - Regularly execute the appropriate [Automated Testing](Automated-Testing.md) .
+   - Regularly execute the appropriate [Automated Testing](Automated-Testing) .
 
 * Frequently commit your changes to the branch.
 
@@ -195,7 +195,7 @@ Once you have created your feature or bugfix branch as described above, a typica
 
 Once your project reaches maturity, reintegration in the main WW4 repository makes it available to everyone. This is done using a `Pull Request`.
 
-Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main code managers. Before you submit a pull request, make sure to verify if your changes satisfy our [checklist for a developer submitting pull requests](./Pull-Request-Checklist.md). When you get to that point, follow the [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork):guidelines:
+Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main code managers. Before you submit a pull request, make sure to verify if your changes satisfy our [checklist for a developer submitting pull requests](Pull-Request-Checklist). When you get to that point, follow the [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork):guidelines:
 
 * Using your browser, navigate to the original repository you created your fork from.
 
@@ -228,7 +228,7 @@ fork.  Now, you can restart the development cycle with new branches created from
 
 # 
 <p align="right">
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/nws.jpg" alt="NWS Logo" height="50" width="50">  
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/ncep_logo.gif" alt="NCEP Logo" height="50" width="75"> 
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/nws.jpg" alt="NWS Logo" height="50" width="50">  
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/ncep_logo.gif" alt="NCEP Logo" height="50" width="75"> 
  </p>

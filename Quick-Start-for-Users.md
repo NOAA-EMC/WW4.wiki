@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
 </p>
 
 # WW4 Quick Start Guide (for users) 
@@ -31,13 +31,13 @@ At the present stage of the development WW4 is not quite mature enough to provid
 
 ## And the some ....
 
-We will be regularly updating the [FAQs page](./FAQ.md) with answers to common questions.
+We will be regularly updating the [FAQs page](FAQ) with answers to common questions.
 
-For information on contributing to WW4, please see the [Contributing to WW4](./Contributing.md) page.
+For information on contributing to WW4, please see the [Contributing to WW4](Contributing) page.
 
 # 
 <p align="right">
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/nws.jpg" alt="NWS Logo" height="50" width="50">  
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/ncep_logo.gif" alt="NCEP Logo" height="50" width="75"> 
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/nws.jpg" alt="NWS Logo" height="50" width="50">  
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/ncep_logo.gif" alt="NCEP Logo" height="50" width="75"> 
  </p>

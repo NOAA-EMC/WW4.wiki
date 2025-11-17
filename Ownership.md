@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
 </p>
 
 # Ownership in WAVEWATCH IV
@@ -40,7 +40,7 @@ As the development of WW4 progresses, we will maintain a much more detailed owne
 
 # 
 <p align="right">
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/nws.jpg" alt="NWS Logo" height="50" width="50">  
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/ncep_logo.gif" alt="NCEP Logo" height="50" width="75"> 
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/nws.jpg" alt="NWS Logo" height="50" width="50">  
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/ncep_logo.gif" alt="NCEP Logo" height="50" width="75"> 
  </p>

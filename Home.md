@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/NOAA-EMC/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
 </p>
 
 # Welcome to the WAVEWATCH IV <sup>TM</sup> portal!
