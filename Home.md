@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
+  <img src="https://github.com/NOAA-EMC/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
 </p>
 
 # Welcome to the WAVEWATCH IV <sup>TM</sup> portal!
 
-WAVEWATCH IV (commonly abbreviated as WW4) is a community wind wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics. It is being developed as a software modernization project for WAVEWATCH III, and as such the next step in a nearly 4 decade journey of WAVEWATCH wind wave models. For a history of these models up to the present version III see [Tolman (2025)](https://doi.org/10.1175/BAMS-D-24-0223.1). For more info see the [About WW4 page](About.md). For some technical information about te wiki page see the [About the wiki page](About-the-wiki.md).
+WAVEWATCH IV (commonly abbreviated as WW4) is a community wind wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics. It is being developed as a software modernization project for WAVEWATCH III, and as such the next step in a nearly 4 decade journey of WAVEWATCH wind wave models. For a history of these models up to the present version III see [Tolman (2025)](https://doi.org/10.1175/BAMS-D-24-0223.1). For more info see the [About WW4 page](./About.md). For some technical information about te wiki page see the [About the wiki page](About-the-wiki.md).
 
 ## Present status of WAVEWATCH IV   
 
@@ -54,7 +54,7 @@ There are no formal tools for WW4 yet. Once the first tools are released, a list
 
 # 
 <p align="right">
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/nws.jpg" alt="NWS Logo" height="50" width="50">  
-  <img src="https://github.com/HendrikTolman-NOAA/sandbox_WW4/wiki/images/ncep_logo.gif" alt="NCEP Logo" height="50" width="75"> 
+  <img src="https://github.com/NOAA-EMC/wiki/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
+  <img src="https://github.com/NOAA-EMC/wiki/wiki/images/nws.jpg" alt="NWS Logo" height="50" width="50">  
+  <img src="https://github.com/NOAA-EMC/wiki/wiki/images/ncep_logo.gif" alt="NCEP Logo" height="50" width="75"> 
  </p>
