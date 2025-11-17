@@ -50,7 +50,7 @@ Documentation is developed in parallel with the code, and will be released with 
 
 ### Tools
  
-There are no formal tools for WW4 yet. Once the first tools are released, a list of tools will be documented on the [Tools](./Tools.md) page.
+There are no formal tools for WW4 yet. Once the first tools are released, a list of tools will be documented on the [Tools](Tools) page.
 
 # 
 <p align="right">
