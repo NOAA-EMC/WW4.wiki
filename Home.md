@@ -14,6 +14,9 @@ WW4 is still in the very early stages of development. A public repository and wi
 
 <p align="center"> *** UNDER CONSTRUCTION *** </p>
 
+Check the [announcements section](https://github.com/NOAA-EMC/WW4/discussions/categories/announcements) of the Discussions page for up to date information of the status of WW4. Check the [Discussions](Discussions) page for how we use this GitHub feature to communicate with the WW4 community.
+
+
 ## Running WAVEWATCH IV
 
 To help you run WW4, we will provide a [Quick Start Guide](Quick-Start-for-Users) and a [User Guide](User-Guide) within this wiki. These links will point to stub pages until the model is sufficiently mature for such pages to become relevant.
