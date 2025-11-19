@@ -4,9 +4,7 @@
 
 # Welcome to the WW4 Discussion page
 
-At this stage of development of WW4 this page is a placeholder only.
-
-Tentatively, we will duplicate the [WW3 approach](https://github.com/NOAA-EMC/WW3/discussions) here.
+Community communications including announcements, questions and suggestions for WW4 will be integrated with the GitHub repository though the GitHub `Discussions` feature. To access this feature, go to the [authoritative repository](https://github.com/NOAA-EMC/WW4) and click on the Discussions link in the top menu bar of the page, or access this feature [directly through its URL](https://github.com/NOAA-EMC/WW4/wiki/Discussion). 
 
 # 
 <p align="right">
