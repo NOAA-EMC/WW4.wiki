@@ -28,7 +28,7 @@ Those who want to contribute to WW4 should start with familiarizing themselves w
 
 ## Reporting issues and asking questions
 
-We are using the GitHub Discussion tool for this as described in the [Discussions](Discussions) page.
+We are using the GitHub Discussion tool for this as described in the [Discussions](Discussions) page, or jump to the [Discussions](https://github.com/NOAA-EMC/WW4/discussions) space/link in the GitHub authoritative WW4 repository directly.
 
 ## And then some ….
 
