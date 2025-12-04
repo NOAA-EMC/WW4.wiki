@@ -82,9 +82,7 @@ Before you can contribute to WW4, you might want to try and run the model. If yo
 
 ## C: Submitting an Issue
 
-Issue with WW4 code  and requests for WW4 code modifications are handled through our wiki page.
-
-**NOTE: This will become a link within the WW4 wiki portal.** 
+Issue with WW4 code and requests for WW4 code modifications are handled through our wiki page. For details, see the [Discussions](Discussions) page in this wiki.
 
 ## D: Submitting Code
 
