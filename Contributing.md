@@ -186,7 +186,7 @@ Once you have created your feature or bugfix branch as described above, a typica
 
   - Commit changes locally in your `cloned` repository
      - Use a commit message in the form "`branch name`>: [description of changes]":  
-    `git commit -m "<branch name>: [description of changes and files affected]"`\
+    `git commit -m "<branch name>: [description of changes and files affected]"`
 
 * Push changes to your GitHub fork  
 `git push origin <branch name>`
