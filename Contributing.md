@@ -82,9 +82,7 @@ Before you can contribute to WW4, you might want to try and run the model. If yo
 
 ## C: Submitting an Issue
 
-Issue with WW4 code  and requests for WW4 code modifications are handled through our wiki page.
-
-**NOTE: This will become a link within the WW4 wiki portal.** 
+Issue with WW4 code and requests for WW4 code modifications are handled through our wiki page. For details, see the [Discussions](Discussions) page in this wiki.
 
 ## D: Submitting Code
 
@@ -116,7 +114,7 @@ Gitflow originated from a [blog that was written by Vincent Driessen in 2010](ht
 
 Practical examples of how this works including a graphics representation of the workflow can be found in the original [blog](https://nvie.com/posts/a-successful-git-branching-model)
 
-### 3. Developing / modifying and submitting code 
+### 3. Developing and submitting code 
 
 Note again that the GitFlow approach described here is operating within a single repository. As the distributed nature of Git implies that you will work in your own local repository, interactions between repositories are also critical. The following subsections steps and procedures in working with multiple repositories and contributing your work to the community.
 

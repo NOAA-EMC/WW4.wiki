@@ -28,13 +28,13 @@ As the development of WW4 progresses, we will maintain a much more detailed owne
 
 <div align="center">
   <br>
-*** PLACEHOLDER FOR TRAGET OWNERSHIP TABLE ***
+*** PLACEHOLDER FOR TARGET OWNERSHIP TABLE ***
   <br>
 </div>
 
 <div align="center">
   <br>
-*** PLACEHOLDER note on automated code review messaging thourgh github based on ownership ***
+*** PLACEHOLDER note on automated code review messaging through github based on ownership ***
   <br>
 </div>
 
