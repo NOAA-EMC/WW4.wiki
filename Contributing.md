@@ -114,7 +114,7 @@ Gitflow originated from a [blog that was written by Vincent Driessen in 2010](ht
 
 Practical examples of how this works including a graphics representation of the workflow can be found in the original [blog](https://nvie.com/posts/a-successful-git-branching-model)
 
-### 3. Developing  and submitting code 
+### 3. Developing and submitting code 
 
 Note again that the GitFlow approach described here is operating within a single repository. As the distributed nature of Git implies that you will work in your own local repository, interactions between repositories are also critical. The following subsections steps and procedures in working with multiple repositories and contributing your work to the community.
 
