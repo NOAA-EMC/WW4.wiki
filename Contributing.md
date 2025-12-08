@@ -106,7 +106,7 @@ Gitflow originated from a [blog that was written by Vincent Driessen in 2010](ht
 
 **feature**: These are the branches where developers work. They are always created off of the **develop** branch to develop new ideas and capabilities. Name we prefer: start name with **FT**.
 
-**bugfix**: (Not part of the original blog) This is a bugfix branch that is only created from  **develop**. This is to address bug fixes to the development branch as such bugs are encountered.  Name we prefer: start name with **BF**.
+**bugfix**: (Not part of the original blog.) This is a bugfix branch that is only created from  **develop**. This is to address bug fixes to the development branch as such bugs are encountered.  Name we prefer: start name with **BF**.
 
 **release**: This branch is created once the development reaches a certain stage that you are ready to “freeze” the code for a) release to the community and/or b) transition to operations. A release branch is where detailed exhaustive testing happens and bugs are fixed. This branch keeps getting merged back to develop to ensure that bug fixes get back to the main development trunk. Name we prefer: start name with **RL**.
 
