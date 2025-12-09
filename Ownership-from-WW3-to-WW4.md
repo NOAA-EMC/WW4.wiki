@@ -13,6 +13,8 @@ This page documents the ownership of options and tools from WW3 and how they map
 
 This section maps options (“switches”) from WW3 to their intended landing place in WW4. The starting point are the switches documented in Section 5.8 of the [WAVEWATCH III<sup>&reg;</sup> Manual v6.0.7](files/manual.pdf) (Download Only). The tables below should be self-explanatory.
 
+[//]: # (We will be maintaining the authoritative version of these tables in a google sheets)
+[//]: # (Provide updates to the tables to the code managers rather than edit them here)
 
 
 
