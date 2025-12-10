@@ -11,7 +11,7 @@ This page documents the ownership of options and tools from WW3 and how they map
 
 ## A: Model Options (switches)
 
-This section maps options (“switches”) from WW3 to their intended landing place in WW4. The starting point are the switches documented in Section 5.8 of the [WAVEWATCH III<sup>&reg;</sup> Manual v6.0.7](files/manual.pdf) (Download Only). The tables below should be self-explanatory.
+This section maps options (“switches”) from WW3 to their intended landing place in WW4. The starting point are the switches documented in Section 5.8 of the [WAVEWATCH III<sup>&reg;</sup> Manual v6.0.7](files/manual.pdf) (Download Only). The tables of switches below require exactly one selection in WW3, unless specified differently.
 
 [//]: # (We will be maintaining the authoritative version of these tables in a google sheets)
 [//]: # (Provide updates to the tables to the code managers rather than edit them here)
@@ -28,17 +28,24 @@ These switches are a holdover from much older versions of WW3 that were effectiv
 ### A.2 Hardware Model and Parallel Approach:
 These two sets of “overlapping” switches are becoming obsolete by always compiling the code with MPI and only activating this as needed, and as MPI has historically become the only parallel technology used in WW3 (no option selection needed).
 
+#### Memory Model
 | switch | WW3                      | owner     | POC           | WW4      |
 | ------ | ------------------------ | --------- | ------------- | -------- |
 | SHRD   | Shared memory model      | Core Team | Code Managers | Obsolete |
 | DIST   | Distributed memory model | Core Team | Code Managers | Obsolete |
 
+#### Message Passing Approach
 | switch | WW3                                     | owner     | POC           | WW4      |
 | ------ | --------------------------------------- | --------- | ------------- | -------- |
 | SHRD   | Shared memory model, no message passing | Core Team | Code Managers | Obsolete |
 | MPI    | Message Passing Interface (MPI)         | Core Team | Code Managers | Obsolete |
 
 
+
+<br>
+<br>
+<br>
+<br>
 
 ## B: Low Level Tools
 
