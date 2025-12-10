@@ -82,7 +82,7 @@ These represent two sets of switches with some shared switches between the group
 | LN1    | Cavaleri and Malanotte-Rizzoli with filter | NCEP      | Hendrik Tolman | Option will be retained |
 
 ### A.6 Selection of input and dissipation
-STAB_n_ switches are optional and additional to corresponding ST_n_ switch:
+STAB _n_ switches are optional and additional to corresponding ST _n_ switch:
 
 | switch | WW3                                                                 | owner     | POC            | WW4                     |
 | ------ | ------------------------------------------------------------------- | --------- | -------------- | ----------------------- |
@@ -96,6 +96,80 @@ STAB_n_ switches are optional and additional to corresponding ST_n_ switch:
 | ST4    | Ardhuin et al (2010)                                                | TBD       | TBD            | TBD                     |
 | ST5    | Slot no longer used                                                 | \---      | \---           | \---                    |
 | ST6    | BYDRZ source term package                                           | TBD       | TBD            | TBD                     |
+
+### A.7 Selection of nonlinear interactions:
+
+| switch | WW3                                  | owner               | POC            | WW4                     |
+| ------ | ------------------------------------ | ------------------- | -------------- | ----------------------- |
+| NL0    | No nonlinear interactions used       | Core Team           | Code Managers  | Option will be retained |
+| NL1    | Discrete interaction approximation   | NCEP                | Hendrik Tolman | TBD (yes?)              |
+|        | Gaussian Quadrature Method           | TBD                 | TBD            | TBD                     |
+| NL2    | Exact interaction approximation      | Gerbrant v. Vledder | N/A            | Would need new owner    |
+| NL3    | Generalized Multiple \\dia\\ (\\gmd) | NCEP                | Hendrik Tolman | TBD (yes?)              |
+| NL4    | Two-scale approximation (TSA)        | TBD                 | TBD            | TBD                     |
+
+### A.8 Selection of bottom friction:
+
+| switch | WW3                                                | owner     | POC            | WW4                     |
+| ------ | -------------------------------------------------- | --------- | -------------- | ----------------------- |
+| BT0    | No bottom friction used                            | Core Team | Code Managers  | Option will be retained |
+| BT1    | JONSWAP bottom friction formulation                | NCEP      | Hendrik Tolman | TBD (yes?)              |
+| BT2-3  | Slots no longer used                               | \---      | \---           | \---                    |
+| BT4    | SHOWEX bottom friction formulation                 | TBD       | TBD            | TBD                     |
+| BT5-7  | Slots have never been used                         | \---      | \---           | \---                    |
+| BT8    | Dalrymple and Liu formulation (fluid mud seafloor) | TBD       | TBD            | TBD                     |
+| BT9    | Ng formulation (fluid mud seafloor                 | TBD       | TBD            | TBD                     |
+
+### A.9 Selection of term for damping by sea ice:
+
+| switch | WW3                                    | owner     | POC           | WW4                     |
+| ------ | -------------------------------------- | --------- | ------------- | ----------------------- |
+| IC0    | No damping by sea ice                  | Core Team | Code Managers | Option will be retained |
+| IC1    | Simple formulation                     | TBD       | TBD           | TBD                     |
+| IC2    | Liu et al. formulation                 | TBD       | TBD           | TBD                     |
+| IC3    | Wang and Shen formulation              | TBD       | TBD           | TBD                     |
+| IC4    | Frequency-dependent damping by sea ice | TBD       | TBD           | TBD                     |
+
+### A.10 Selection of term for scattering by sea ice:
+
+| switch | WW3                                            | owner     | POC           | WW4                     |
+| ------ | ---------------------------------------------- | --------- | ------------- | ----------------------- |
+| IS0    | No scattering by sea ice                       | Core Team | Code Managers | Option will be retained |
+| IS1    | Diffusive scattering by sea ice (simple)       | TBD       | TBD           | TBD                     |
+| IS2    | Floe-size dependent scattering and dissipation | TBD       | TBD           | TBD                     |
+
+### A.11 Selection of term for reflection:
+
+| switch | WW3                                           | owner     | POC           | WW4                     |
+| ------ | --------------------------------------------- | --------- | ------------- | ----------------------- |
+| REF0   | No reflection                                 | Core Team | Code Managers | Option will be retained |
+| REF1   | Enables reflection of shorelines and icebergs | TBD       | TBD           | TBD                     |
+
+### A.12 Selection depth-induced breaking:
+
+| switch | WW3                            | owner     | POC           | WW4                     |
+| ------ | ------------------------------ | --------- | ------------- | ----------------------- |
+| DB0    | No depth-induced breaking used | Core Team | Code Managers | Option will be retained |
+| DB1    | Battjes-Janssen                | TBD       | TBD           | TBD                     |
+
+### A.13 Selection of triad interactions:
+
+| switch | WW3                                   | owner     | POC           | WW4                     |
+| ------ | ------------------------------------- | --------- | ------------- | ----------------------- |
+| TR0    | No triad interactions used            | Core Team | Code Managers | Option will be retained |
+| TR1    | Lumped Triad Interaction (LTA) method | TBD       | TBD           | TBD                     |
+
+### A.14 Selection of bottom scattering
+
+| switch | WW3                  | owner     | POC           | WW4                     |
+| ------ | -------------------- | --------- | ------------- | ----------------------- |
+| BS0    | No bottom scattering | Core Team | Code Managers | Option will be retained |
+| BS1    | Magne and Ardhuin    | TBD       | TBD           | TBD                     |
+
+
+
+
+
 
 
 
