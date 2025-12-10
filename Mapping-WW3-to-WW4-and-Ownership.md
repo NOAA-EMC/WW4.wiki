@@ -15,10 +15,28 @@ This section maps options (“switches”) from WW3 to their intended landing pl
 
 [//]: # (We will be maintaining the authoritative version of these tables in a google sheets)
 [//]: # (Provide updates to the tables to the code managers rather than edit them here)
+[//]: # (Using Table to Markdown google tool to create markdown text)
 
+### A.1 Machine dependent code:
+These switches are a holdover from much older versions of WW3 that were effectively obsolete and become even more so as we transition away from Fortran.
 
+| switch | WW3                                                                                  | owner     | POC           | WW4      |
+| ------ | ------------------------------------------------------------------------------------ | --------- | ------------- | -------- |
+| F90    | FORTRAN-90 style date and time capturing and program abort.                          | Core Team | Code Managers | Obsolete |
+| DUM    | Dummy to be used if WAVEWATCH III is to be installed on previously untried hardware. | Core Team | Code Managers | Obsolete |
 
+### A.2 Hardware Model and Parallel Approach:
+These two sets of “overlapping” switches are becoming obsolete by always compiling the code with MPI and only activating this as needed, and as MPI has historically become the only parallel technology used in WW3 (no option selection needed).
 
+| switch | WW3                      | owner     | POC           | WW4      |
+| ------ | ------------------------ | --------- | ------------- | -------- |
+| SHRD   | Shared memory model      | Core Team | Code Managers | Obsolete |
+| DIST   | Distributed memory model | Core Team | Code Managers | Obsolete |
+
+| switch | WW3                                     | owner     | POC           | WW4      |
+| ------ | --------------------------------------- | --------- | ------------- | -------- |
+| SHRD   | Shared memory model, no message passing | Core Team | Code Managers | Obsolete |
+| MPI    | Message Passing Interface (MPI)         | Core Team | Code Managers | Obsolete |
 
 
 
