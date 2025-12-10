@@ -46,25 +46,56 @@ These represent two sets of switches with some shared switches between the group
 **Primary selections about order of scheme and associated GFE alleviation:** Tentatively, we intend to build a systematic GSE alleviation into the governing equations rather than the numerical solutions, making most options here obsolete.
 | switch | WW3                                                                    | owner     | POC           | WW4                      |
 | ------ | ---------------------------------------------------------------------- | --------- | ------------- | ------------------------ |
-| PR0    | No propagation scheme / GSE alleviation used                           | Core Team | Code Managers | Option will be retained. |
-| PR1    | First order propagation scheme, no GSE alleviation                     | Core Team | Code Managers | Tentatively obsolete     |
-| PR2    | Higher-order schemes with Booij and Holthuijsen (1987) GFE alleviation | Core Team | Code Managers | Tentatively obsolete     |
-| PR3    | Higher-order schemes with Tolman (2002) averaging GFE alleviation.     | Core Team | Code Managers | Tentatively obsolete     |
+| PR0    | No propagation scheme / GSE alleviation used                           | Core Team | Code Managers | Option will be retained  |
+| PR1    | First order propagation scheme, no GSE alleviation                     | Core Team | Code Managers | Tentatively not ported   |
+| PR2    | Higher-order schemes with Booij and Holthuijsen (1987) GFE alleviation | Core Team | Code Managers | Tentatively not ported   |
+| PR3    | Higher-order schemes with Tolman (2002) averaging GFE alleviation.     | Core Team | Code Managers | Tentatively not ported   |
+| PR4    | Slot no longer used                                                    | \---      | \---          | \---                     |
 | PRX    | Template for user provided scheme                                      | Core Team | Code Managers | Option will be retained. |
 
 **Secondary selections, focusing on numerical approaches:** As these numerical approaches are associated with traditional structured grids, they are tentatively obsolete in WW4.
 
-| switch | WW3                                   | owner         | POC            | WW4                      |
-| ------ | ------------------------------------- | ------------- | -------------- | ------------------------ |
-| PR0    | No propagation scheme used            | Core Team     | Code Managers  | Option will be retained. |
-| PR1    | First-order propagation scheme        | NCEP          | Hendrik Tolman | Tentatively obsolete     |
-| UNO    | Second-order (UNO) propagation scheme | UK Met Office | TBD            | Tentatively obsolete     |
-| PR3    | Third-order (UQ) propagation scheme   | NCEP          | Hendrik Tolman | Tentatively obsolete     |
+| switch | WW3                                   | owner         | POC            | WW4                     |
+| ------ | ------------------------------------- | ------------- | -------------- | ----------------------- |
+| PR0    | No propagation scheme used            | Core Team     | Code Managers  | Option will be retained |
+| PR1    | First-order propagation scheme        | NCEP          | Hendrik Tolman | Tentatively not ported  |
+| UNO    | Second-order (UNO) propagation scheme | UK Met Office | TBD            | Tentatively not ported  |
+| UQ     | Third-order (UQ) propagation scheme   | NCEP          | Hendrik Tolman | Tentatively not ported  |
 
+### A.4 Flux Computation
 
+| switch | WW3                                                                     | owner     | POC           | WW4                     |
+| ------ | ----------------------------------------------------------------------- | --------- | ------------- | ----------------------- |
+| FLX0   | No routine used; flux computation included in source terms              | Core Team | Code Managers | Option will be retained |
+| FLX1   | Friction velocity according to Wu                                       | TBD       | TBD           | TBD                     |
+| FLX2   | Friction velocity from Tolman and Chalikov                              | TBD       | TBD           | TBD                     |
+| FLX3   | Friction velocity from Tolman and Chalikov with cap                     | TBD       | TBD           | TBD                     |
+| FLX4   | Friction velocity according to ???                                      | TBD       | TBD           | TBD                     |
+| FLX5   | Friction velocity from atmospheric stress (stresses should be an input) | TBD       | TBD           | TBD                     |
 
+### A.5 Selection of linear input
 
+| switch | WW3                                        | owner     | POC            | WW4                     |
+| ------ | ------------------------------------------ | --------- | -------------- | ----------------------- |
+| LN0    | No linear input                            | Core Team | Code Managers  | Option will be retained |
+| SEED   | Spectral seeding                           | NCEP      | Hendrik Tolman | Option will be retained |
+| LN1    | Cavaleri and Malanotte-Rizzoli with filter | NCEP      | Hendrik Tolman | Option will be retained |
 
+### A.6 Selection of input and dissipation
+STAB_n_ switches are optional and additional to corresponding ST_n_ switch:
+
+| switch | WW3                                                                 | owner     | POC            | WW4                     |
+| ------ | ------------------------------------------------------------------- | --------- | -------------- | ----------------------- |
+| ST0    | No input and dissipation used                                       | Core Team | Code Managers  | Option will be retained |
+| ST1    | WAM cycle 3 physics                                                 | NCEP      | Hendrik Tolman | TBD (no ?)              |
+| ST2    | Tolman and Chlikov (1996)                                           | NCEP      | Hendrik Tolman | TBD (no ?)              |
+| STAB0  | No stability correction. Compatible with any ST_n \_ package        | Core Team | Code Managers  | Option will be retained |
+| STAB2  | Enable stability correction fot ST2 only                            | NCEP      | Hendrik Tolman | Same as ST2             |
+| ST3    | WAM cycle 4 and variants                                            | TBD       | TBD            | TBD                     |
+| STAB3  | Stability correction from Adballa and Bidlot (2002) for ST3 and ST4 | TBD       | TBD            | TBD                     |
+| ST4    | Ardhuin et al (2010)                                                | TBD       | TBD            | TBD                     |
+| ST5    | Slot no longer used                                                 | \---      | \---           | \---                    |
+| ST6    | BYDRZ source term package                                           | TBD       | TBD            | TBD                     |
 
 
 
