@@ -7,7 +7,7 @@
 This page documents the ownership of options and tools from WW3 and how they map to WW4. This mapping is performed to help the development of WW4, in particular with respect to removing obsolete code and to consolidate tools. This page will be retained after the development of WW4 is reasonably mature in order to document for users where WW3 capabilities can or cannot be found, and what is not protected from WW3 to WW4. This page consists of two parts
 
 - [A: Model Options](#a-model-options-switches)
-- [B: Low Level Tools](#b-low-;eve;-tools)
+- [B: Low Level Tools](#b-low-level-tools)
 
 ## A: Model Options (switches)
 
