@@ -11,7 +11,7 @@ This page documents the ownership of options and tools from WW3 and how they map
 
 ## A: Model Options (switches)
 
-This section maps options (“switches”) from WW3 to their intended landing place in WW4. The starting point are the switches documented in Section 5.8 of the [WAVEWATCH III<sup>&reg;</sup> Manual v6.0.7](files/manual.pdf) (Download Only). The tables of switches below require exactly one selection in WW3, unless specified differently.
+This section maps options (“switches”) from WW3 to their intended landing place in WW4. The starting point are the switches documented in Section 5.8 of the [WAVEWATCH III<sup>&reg;</sup> Manual v6.0.7](files/manual.pdf) (Download Only). The tables of switches below require exactly one selection each in WW3, unless specified differently.
 
 [//]: # (We will be maintaining the authoritative version of these tables in a google sheets)
 [//]: # (Provide updates to the tables to the code managers rather than edit them here)
@@ -197,6 +197,47 @@ STAB _n_ switches are optional and additional to corresponding ST _n_ switch:
 | CRX0   | No interpolation                            | NCEP  | Hendrik Tolman | Option will be retained |
 | CRX1   | Approximately linear speed interpolation    | NCEP  | Hendrik Tolman | Option will be retained |
 | CRX2   | Approximately quadratic speed interpolation | NCEP  | Hendrik Tolman | Option will be retained |
+
+### A.19 Switch for user supplied GRIB package:
+As we plan to move to a community supported C++ GRIB package user-supplied packages will become obsolete here.
+
+| switch | WW3                 | owner | POC  | WW4      |
+| ------ | ------------------- | ----- | ---- | -------- |
+| NOGRB  | No package included | \---  | \--- | Obsolete |
+| NCEP2  | NCEP GRIB2 package  | \---  | \--- | Obsolete |
+
+### A.20 Optional switches:
+
+Optional switches in WW3  do not require a specific number of switches to be selected per group, but may require specific switch combinations. As the goal of this wiki page is to document the transition from WW3 to WW4, such details will not be reproduced here (see the WW3 menial if you are interested in this).
+
+**Optional output:**
+
+WW3 has many output options managed by switches (presently O1 through O16). As many of these options are embedded in the actual WW3 code, each of them will be re-assessed as we are considering the corresponding codes for transition to WW4. Hence, individual output options will not be documented here.
+
+**Hybrid parallelization:**
+
+Because one of the reasons for developing WW4 has been to completely re-design its parallel approaches, all old WW3 switches are by definition obsolete, although some of the functionality behind these switches may find its way into the new code.
+
+| switch | WW3                                                         | owner | POC  | WW4      |
+| ------ | ----------------------------------------------------------- | ----- | ---- | -------- |
+| OMPG   | Activate OpenMP general loop paralellization directives.    | \---  | \--- | Obsolete |
+| OMPH   | Activate hybrid MPI-OpenMP loop paralellization directives. | \---  | \--- | Obsolete |
+| PDLIB  | Activate untructured grid dmain decompositions tools.       | \---  | \--- | Obsolete |
+| B4B    | Enforce bit-for-bit reproducibility of OpenMP enabled code  | \---  | \--- | Obsolete |
+
+**Moving grid options:**
+
+This represents a simple correction to the governing equations that has been proven to support research. Due to its simplicity and value, this option is tentatively scheduled for conversion, but has low priority. 
+
+| switch | WW3                                                         | owner | POC            | WW4        |
+| ------ | ----------------------------------------------------------- | ----- | -------------- | ---------- |
+| MGP    | Activate propagation correction for moving grid             | NCEP  | Hendrik Tolman | TBD (yes?) |
+| MGW    | Apply wind correction in moving grid approach               | NCEP  | Hendrik Tolman | TBD (yes?) |
+| MGG    | Activate GSE alleviation correction in associated averaging | NCEP  | Hendrik Tolman | Obsolete   |
+
+**Miscellaneous switches**
+
+For references and details of the various switches, see the [WAVEWATCH III Manual v6.0.7](files/manual.pdf) (Download Only).
 
 
 
