@@ -159,17 +159,44 @@ STAB _n_ switches are optional and additional to corresponding ST _n_ switch:
 | TR0    | No triad interactions used            | Core Team | Code Managers | Option will be retained |
 | TR1    | Lumped Triad Interaction (LTA) method | TBD       | TBD           | TBD                     |
 
-### A.14 Selection of bottom scattering
+### A.14 Selection of bottom scattering:
 
 | switch | WW3                  | owner     | POC           | WW4                     |
 | ------ | -------------------- | --------- | ------------- | ----------------------- |
 | BS0    | No bottom scattering | Core Team | Code Managers | Option will be retained |
 | BS1    | Magne and Ardhuin    | TBD       | TBD           | TBD                     |
 
+### A.15 Selection of method of wind/momentum/air density interpolation in time:
 
+| switch | WW3                                   | owner | POC            | WW4                     |
+| ------ | ------------------------------------- | ----- | -------------- | ----------------------- |
+| WNT0   | No interpolation                      | NCEP  | Hendrik Tolman | Option will be retained |
+| WNT1   | Linear interpolation                  | NCEP  | Hendrik Tolman | Option will be retained |
+| WNT2   | Approximately quadratic interpolation | NCEP  | Hendrik Tolman | Option will be retained |
 
+### A.16 Selection of method of wind/momentum/air density interpolation in space:
 
+| switch | WW3                                         | owner | POC            | WW4                     |
+| ------ | ------------------------------------------- | ----- | -------------- | ----------------------- |
+| WNX0   | No interpolation                            | NCEP  | Hendrik Tolman | Option will be retained |
+| WNX1   | Approximately linear speed interpolation    | NCEP  | Hendrik Tolman | Option will be retained |
+| WNX2   | Approximately quadratic speed interpolation | NCEP  | Hendrik Tolman | Option will be retained |
 
+### A.17 Selection of method of current interpolation in time:
+
+| switch | WW3                                   | owner | POC            | WW4                     |
+| ------ | ------------------------------------- | ----- | -------------- | ----------------------- |
+| CRT0   | No interpolation                      | NCEP  | Hendrik Tolman | Option will be retained |
+| CRT1   | Linear interpolation                  | NCEP  | Hendrik Tolman | Option will be retained |
+| CRT2   | Approximately quadratic interpolation | NCEP  | Hendrik Tolman | Option will be retained |
+
+### A.18 Selection of method of current interpolation in space:
+
+| switch | WW3                                         | owner | POC            | WW4                     |
+| ------ | ------------------------------------------- | ----- | -------------- | ----------------------- |
+| CRX0   | No interpolation                            | NCEP  | Hendrik Tolman | Option will be retained |
+| CRX1   | Approximately linear speed interpolation    | NCEP  | Hendrik Tolman | Option will be retained |
+| CRX2   | Approximately quadratic speed interpolation | NCEP  | Hendrik Tolman | Option will be retained |
 
 
 
