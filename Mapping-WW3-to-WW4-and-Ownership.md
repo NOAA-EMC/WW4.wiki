@@ -275,14 +275,10 @@ For references and details of the various switches, see Section 5.9 of the [WAVE
 | WRST    | Save wind in restart and use in first time step in WMESMF                                                | TBD   | TBD            | TBD                     |
 | XW0     | Swell diffusion only in UQ scheme.                                                                       | NCEP  | Hendrik Tolman | Tentatively not ported  |
 | XW1     | Id. wave growth diffusion only                                                                           | NCEP  | Hendrik Tolman | Tentatively not ported  |
-<br>
-<br>
-<br>
-<br>
 
 ## B: Low Level Tools
 
-The tools considered here are the code to run a stand-alone model and process its in and output, not more complicated tools such as grid generation or decomposition. Initial information will be provided as Phase III of the WW4 project progresses.
+The tools considered here are the code to run a stand-alone model and process its in and output, not more complicated tools such as grid generation or decomposition. Initial information will be developed in Phase III of the WW4 project.
 
 # 
 <p align="right">
