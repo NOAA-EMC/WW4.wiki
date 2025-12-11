@@ -2,9 +2,9 @@
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
 </p>
 
-# Mapping WW3<sup>®</sup> to WW4<sup>TM</sup> (from ownership perspective)
+# Mapping WW3<sup>®</sup> to WW4<sup>TM</sup> (and ownership)
 
-This page documents the ownership of options and tools from WW3 and how they map to WW4. This mapping is performed to help the development of WW4, in particular with respect to removing obsolete code and to consolidate tools. This page will be retained after the development of WW4 is reasonably mature in order to document for users where WW3 capabilities can or cannot be found, and what is not protected from WW3 to WW4. This page consists of two parts
+This page documents the ownership of options and tools from WW3 and how they map to WW4. This mapping is performed to help the development of WW4, in particular with respect to removing obsolete code and to consolidate options and tools. This page will be retained after the development of WW4 is reasonably mature in order to document for users where WW3 capabilities can or cannot be found, and what is not ported from WW3 to WW4. This page consists of two parts
 
 - [A: Model Options](#a-model-options-switches)
 - [B: Low Level Tools](#b-low-level-tools)
@@ -237,10 +237,44 @@ This represents a simple correction to the governing equations that has been pro
 
 **Miscellaneous switches**
 
-For references and details of the various switches, see the [WAVEWATCH III Manual v6.0.7](files/manual.pdf) (Download Only).
+For references and details of the various switches, see Section 5.9 of the [WAVEWATCH III Manual v6.0.7](files/manual.pdf) (Download Only).
 
-
-
+| switch  | WW3                                                                                                      | owner | POC            | WW4                     |
+| ------- | -------------------------------------------------------------------------------------------------------- | ----- | -------------- | ----------------------- |
+| COU     | Activates the calculation of variables required for coupling                                             | TBD   | TBD            | TBD                     |
+| DSS0    | Switch off frequency dispersion in diffusive dispersion correction                                       | NCEP  | Hendrik Tolman | Obsolete ?              |
+| FLD1    | Sea-state dependent friction velocity                                                                    | TBD   | TBD            | TBD                     |
+| FLD2    | Sea-state dependent friction velocity                                                                    | TBD   | TBD            | TBD                     |
+| IG1     | Second-order spectrum and free infragravity waves                                                        | TBD   | TBD            | TBD                     |
+| MLIM    | Use Miche-style shallow water limiter                                                                    | NCEP  | Hendrik Tolman | Obsolete                |
+| MPIBDI  | Experimental parallelization of multi-grid model initialization                                          | TBD   | TBD            | Obsolete                |
+| MPIT    | Test output for MPI initializations                                                                      | NCEP  | Hendrik Tolman | Obsolete                |
+| MPRF    | Profiling of individual models and nesting in ww3_multi                                                  | NCEP  | Hendrik Tolman | Obsolete                |
+| NCO     | Code modifications for operational implementation at NCO (NCEP Central Operations)                       | NCEP  | Hendrik Tolman | TBD                     |
+| NLS     | Activate nonlinear smoother                                                                              | NCEP  | Hendrik Tolman | Option will be retained |
+| NNT     | Generate file test_data_nnn.ww3 with spectra and nonlinear interactions for training and testing of NNIA | NCEP  | Hendrik Tolman | Obsolete                |
+| OASIS   | Initializes OASIS Coupler                                                                                | TBD   | TBD            | TBD                     |
+| OASACM  | OASIS atmospheric model coupling fields                                                                  | TBD   | TBD            | TBD                     |
+| OASOCM  | OASIS oceanic model coupling fields                                                                      | TBD   | TBD            | TBD                     |
+| OASICM  | OASIS sea ice model coupling fields                                                                      | TBD   | TBD            | TBD                     |
+| REFRX   | Enables refraction based on spatial gradients in phase velocity (ice)                                    | TBD   | TBD            | TBD                     |
+| REFT    | Test output for shoreline reflection for REF1                                                            | TBD   | TBD            | TBD                     |
+| RTD     | Rotated grid option                                                                                      | TBD   | TBD            | TBD                     |
+| RWND    | Correct wind speed for current velocity                                                                  | NCEP  | Hendrik Tolman | Tentatively not ported  |
+| S       | Enable subroutine tracing using STRACE routine                                                           | NCEP  | Hendrik Tolman | Obsolete                |
+| SCRIP   | Enable SCRIP remapping routines                                                                          | TBD   | TBD            | TBD                     |
+| SCRIPNC | Enable storage of remapping weights in NetCDF files                                                      | TBD   | TBD            | TBD                     |
+| SEC1    | Enable the use of global time steps less than 1s                                                         | TBD   | TBD            | TBD                     |
+| SMC     | Activate SMC grid                                                                                        | TBD   | TBD            | TBD                     |
+| T       | Enable test output throughout the program(s)                                                             | NCEP  | Hendrik Tolman | Tentatively not ported  |
+| TDYN    | Dynamic increment of swell age in diffusive dispersion correction (test cases only).                     | NCEP  | Hendrik Tolman | Obsolete ?              |
+| TIDE    | Enables tidal analysis                                                                                   | TBD   | TBD            | TBD                     |
+| TIDET   | Test output for tidal analysis                                                                           | TBD   | TBD            | TBD                     |
+| TRKNC   | Activates the NetCDF API in the wave system tracking post-processing program                             | TBD   | TBD            | TBD                     |
+| UOST    | Enable the unresolved obstacles source term                                                              | TBD   | TBD            | TBD                     |
+| WRST    | Save wind in restart and use in first time step in WMESMF                                                | TBD   | TBD            | TBD                     |
+| XW0     | Swell diffusion only in UQ scheme.                                                                       | NCEP  | Hendrik Tolman | Tentatively not ported  |
+| XW1     | Id. wave growth diffusion only                                                                           | NCEP  | Hendrik Tolman | Tentatively not ported  |
 <br>
 <br>
 <br>
