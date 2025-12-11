@@ -2,6 +2,21 @@
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
 </p>
 
+[//]: # (***************************************************** )
+[//]: # (*** EMBEDDED COMMENTS FOR DEVELOPERS OF THIS PAGE *** )
+[//]: # (***************************************************** )
+[//]: # ( )
+[//]: # (Hendrik is maintaining the authoritative version of these tables in a google sheets)
+[//]: # (    The title of the google sheet is <WW3 to WW4 mapping and ownership> )
+[//]: # (    The location is https://docs.google.com/spreadsheets/d/1e_7haiutsyq6Yy7ha06nlBpKPmTj-FfjESZ-8pQIHio/edit?usp=drive_link)
+[//]: # ( )
+[//]: # (Provide updates to the tables to the code managers rather than edit them here)
+[//]: # (Alternatively, ask for access to the google sheet to provide updates, and the code managers will update this page)
+[//]: # (We are using the <Table to Markdown> google tool to create markdown text from google sheets)
+[//]: # ( )
+[//]: # (***************************************************** )
+[//]: # (***           END OF EMBEDDED COMMENTS            *** )
+[//]: # (***************************************************** )
 # Mapping WW3<sup>®</sup> to WW4<sup>TM</sup> (and ownership)
 
 This page documents the ownership of options and tools from WW3 and how they map to WW4. This mapping is performed to help the development of WW4, in particular with respect to removing obsolete code and to consolidate options and tools. This page will be retained after the development of WW4 is reasonably mature in order to document for users where WW3 capabilities can or cannot be found, and what is not ported from WW3 to WW4. This page consists of two parts
@@ -13,9 +28,21 @@ This page documents the ownership of options and tools from WW3 and how they map
 
 This section maps options (“switches”) from WW3 to their intended landing place in WW4. The starting point are the switches documented in Section 5.8 of the [WAVEWATCH III<sup>&reg;</sup> Manual v6.0.7](files/manual.pdf) (Download Only). The tables of switches below require exactly one selection each in WW3, unless specified differently.
 
-[//]: # (We will be maintaining the authoritative version of these tables in a google sheets)
+[//]: # (***************************************************** )
+[//]: # (*** EMBEDDED COMMENTS FOR DEVELOPERS OF THIS PAGE *** )
+[//]: # (***************************************************** )
+[//]: # ( )
+[//]: # (Hendrik is maintaining the authoritative version of these tables in a google sheets)
+[//]: # (    The title of the google sheet is <WW3 to WW4 mapping and ownership> )
+[//]: # (    The location is https://docs.google.com/spreadsheets/d/1e_7haiutsyq6Yy7ha06nlBpKPmTj-FfjESZ-8pQIHio/edit?usp=drive_link)
+[//]: # ( )
 [//]: # (Provide updates to the tables to the code managers rather than edit them here)
-[//]: # (Using Table to Markdown google tool to create markdown text)
+[//]: # (Alternatively, ask for access to the google sheet to provide updates, and the code managers will update this page)
+[//]: # (We are using the <Table to Markdown> google tool to create markdown text from google sheets)
+[//]: # ( )
+[//]: # (***************************************************** )
+[//]: # (***           END OF EMBEDDED COMMENTS            *** )
+[//]: # (***************************************************** )
 
 ### A.1 Machine dependent code:
 These switches are a holdover from much older versions of WW3 that were effectively obsolete and become even more so as we transition away from Fortran.
