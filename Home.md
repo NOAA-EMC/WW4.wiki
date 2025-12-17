@@ -4,7 +4,7 @@
 
 # Welcome to the WAVEWATCH IV<sup> TM</sup> portal!
 
-WAVEWATCH IV (commonly abbreviated as WW4<sup> TM</sup>) is a community wind wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics. It is being developed as a software modernization project for WAVEWATCH III, and as such the next step in a nearly 4 decade journey of WAVEWATCH wind wave models. For a history of these models up to the present version III see [Tolman (2025)](https://doi.org/10.1175/BAMS-D-24-0223.1). For more info see the [About WW4 page](https://github.com/NOAA-EMC/WW4/wiki/About). For some technical information about te wiki page see the [About the wiki page](About-the-wiki).
+WAVEWATCH IV (commonly abbreviated as WW4<sup> TM</sup>) is a community wind wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics. It is being developed as a software modernization project for WAVEWATCH III, and as such the next step in a nearly 4 decade journey of WAVEWATCH wind wave models. For a history of these models up to the present version III see [Tolman (2025)](https://doi.org/10.1175/BAMS-D-24-0223.1). For more info see the [About WW4 page](https://github.com/NOAA-EMC/WW4/wiki/About). For some technical information about the wiki page see the [About the wiki page](About-the-wiki).
 
 ## Present status of WAVEWATCH IV   
 
