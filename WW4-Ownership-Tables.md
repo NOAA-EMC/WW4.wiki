@@ -12,7 +12,8 @@ At this stage of development of WW4 this page is a placeholder only.
 *** PLACEHOLDER note on automated code review messaging through github based on ownership ***
   <br>
 </div>
- 
+
+# 
 <p align="right">
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/nws.jpg" alt="NWS Logo" height="50" width="50">  
