@@ -8,7 +8,8 @@ WAVEWATCH is a fairly complex modeling system with many contributors. Many of th
 
  - For each building block of WW4, a unique “owner” is identified.
  - When new code, tools, or options are submitted to WW4, the submitter tentatively identified as the code owner.
- - The owner is responsible for any issues with their code, in particular for bugs, porting to new hardware and compilers, and for general support of the code. The latter may include questions from users about this code or data, and issues identified with this code or data.
+ - The owner is responsible for any issues with their contribution, in particular for bugs, assisting with porting to new hardware and compilers if needed, and for general support. The latter may include questions from users about this code or data, and issues identified with this code or data.
+
  - Ownership can be transferred, either by mutual agreement, or if existing users and developers want to retain pieces of WW4 for which the original owner is no longer available (see next point).
  - If an owner can no longer be identified, the corresponding part of the code may be removed from the model.
  - For this to work effectively, code owners for WW4 are expected to participate in regular WW4 code management meetings, which are tentatively organized by NWS.
