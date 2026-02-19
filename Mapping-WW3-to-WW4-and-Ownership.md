@@ -20,7 +20,7 @@
 # Mapping WW3<sup>®</sup> to WW4<sup>TM</sup> (and ownership)
 
 <p align="right">
-Database version 2.4.0  dated February 19, 2026
+Database version 2.5.0  dated February 19, 2026
 </p>
 
 This page documents the ownership of options and tools from WW3 and how they map to WW4. This mapping is performed to help the development of WW4, in particular with respect to removing obsolete code and to consolidate options and tools. This page will be retained after the development of WW4 is reasonably mature in order to document for users where WW3 capabilities can or cannot be found, and what is not ported from WW3 to WW4. 
@@ -143,49 +143,49 @@ STAB _n_ switches are optional and additional to corresponding ST _n_ switch:
 
 ### A.9 Selection of term for damping by sea ice:
 
-| switch | WW3                                    | owner        | POC             | WW4                                                 |
-| ------ | -------------------------------------- | ------------ | --------------- | --------------------------------------------------- |
-| IC0    | No damping by sea ice                  | Core Team    | Code Managers   | Option will be retained                             |
-| IC1    | Simple formulation                     | NRL          | Erick Rogers    | TBD (no? can be emulated by IC4 but is trivil code) |
-| IC2    | Liu et al. formulation                 | Ifremer/LOPS | Fabrice Ardhuin | Option will be retained                             |
-| IC3    | Wang and Shen formulation              | NRL          | Erick Rogers    | TBD (no?)                                           |
-| IC4    | Frequency-dependent damping by sea ice | NRL          | Erick Rogers    | Option will be retained                             |
+| switch | WW3                                    | owner        | POC             | WW4                     |
+| ------ | -------------------------------------- | ------------ | --------------- | ----------------------- |
+| IC0    | No damping by sea ice                  | Core Team    | Code Managers   | Option will be retained |
+| IC1    | Simple formulation                     | NRL          | Erick Rogers    | TBD (no?)               |
+| IC2    | Liu et al. formulation                 | Ifremer/LOPS | Fabrice Ardhuin | Option will be retained |
+| IC3    | Wang and Shen formulation              | NRL          | Erick Rogers    | TBD (no?)               |
+| IC4    | Frequency-dependent damping by sea ice | NRL          | Erick Rogers    | Option will be retained |
 
 ### A.10 Selection of term for scattering by sea ice:
 
-| switch | WW3                                            | owner     | POC           | WW4                     |
-| ------ | ---------------------------------------------- | --------- | ------------- | ----------------------- |
-| IS0    | No scattering by sea ice                       | Core Team | Code Managers | Option will be retained |
-| IS1    | Diffusive scattering by sea ice (simple)       | TBD       | TBD           | TBD                     |
-| IS2    | Floe-size dependent scattering and dissipation | TBD       | TBD           | TBD                     |
+| switch | WW3                                            | owner        | POC             | WW4                     |
+| ------ | ---------------------------------------------- | ------------ | --------------- | ----------------------- |
+| IS0    | No scattering by sea ice                       | Core Team    | Code Managers   | Option will be retained |
+| IS1    | Diffusive scattering by sea ice (simple)       | TBD          | TBD             | TBD                     |
+| IS2    | Floe-size dependent scattering and dissipation | Ifremer/LOPS | Fabrice Ardhuin | Option will be retained |
 
 ### A.11 Selection of term for reflection:
 
-| switch | WW3                                           | owner     | POC           | WW4                     |
-| ------ | --------------------------------------------- | --------- | ------------- | ----------------------- |
-| REF0   | No reflection                                 | Core Team | Code Managers | Option will be retained |
-| REF1   | Enables reflection of shorelines and icebergs | TBD       | TBD           | TBD                     |
+| switch | WW3                                           | owner        | POC             | WW4                     |
+| ------ | --------------------------------------------- | ------------ | --------------- | ----------------------- |
+| REF0   | No reflection                                 | Core Team    | Code Managers   | Option will be retained |
+| REF1   | Enables reflection of shorelines and icebergs | Ifremer/LOPS | Fabrice Ardhuin | Option will be retained |
 
 ### A.12 Selection depth-induced breaking:
 
 | switch | WW3                            | owner     | POC           | WW4                     |
 | ------ | ------------------------------ | --------- | ------------- | ----------------------- |
 | DB0    | No depth-induced breaking used | Core Team | Code Managers | Option will be retained |
-| DB1    | Battjes-Janssen                | TBD       | TBD           | TBD                     |
+| DB1    | Battjes-Janssen                | TBD       | TBD           | Option will be retained |
 
 ### A.13 Selection of triad interactions:
 
 | switch | WW3                                   | owner     | POC           | WW4                     |
 | ------ | ------------------------------------- | --------- | ------------- | ----------------------- |
 | TR0    | No triad interactions used            | Core Team | Code Managers | Option will be retained |
-| TR1    | Lumped Triad Interaction (LTA) method | TBD       | TBD           | TBD                     |
+| TR1    | Lumped Triad Interaction (LTA) method | TBD       | TBD           | Option will be retained |
 
 ### A.14 Selection of bottom scattering:
 
-| switch | WW3                  | owner     | POC           | WW4                     |
-| ------ | -------------------- | --------- | ------------- | ----------------------- |
-| BS0    | No bottom scattering | Core Team | Code Managers | Option will be retained |
-| BS1    | Magne and Ardhuin    | TBD       | TBD           | TBD                     |
+| switch | WW3                  | owner        | POC             | WW4                     |
+| ------ | -------------------- | ------------ | --------------- | ----------------------- |
+| BS0    | No bottom scattering | Core Team    | Code Managers   | Option will be retained |
+| BS1    | Magne and Ardhuin    | Ifremer/LOPS | Fabrice Ardhuin | Option will be retained |
 
 ### A.15 Selection of method of wind/momentum/air density interpolation in time:
 
