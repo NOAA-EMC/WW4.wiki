@@ -20,7 +20,7 @@
 # Mapping WW3<sup>®</sup> to WW4<sup>TM</sup> (and ownership)
 
 <p align="right">
-Database version 2.0.0  dated February 19, 2026
+Database version 2.1.0  dated February 19, 2026
 </p>
 
 This page documents the ownership of options and tools from WW3 and how they map to WW4. This mapping is performed to help the development of WW4, in particular with respect to removing obsolete code and to consolidate options and tools. This page will be retained after the development of WW4 is reasonably mature in order to document for users where WW3 capabilities can or cannot be found, and what is not ported from WW3 to WW4. 
@@ -41,11 +41,10 @@ This section maps options (“switches”) from WW3 to their intended landing pl
 ### A.1 Machine dependent code:
 These switches are a holdover from much older versions of WW3 that were effectively obsolete and become even more so as we transition away from Fortran.
 
-| switch | WW3                                                                                                                                             | owner | POC | WW4      |
-| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------- | ----- | --- | -------- |
-| F90    | FORTRAN-90 style date and time capturing and program abort. No longer used in most recent developmental version of WW3                          | N/A   | N/A | Obsolete |
-| DUM    | Dummy to be used if WAVEWATCH III is to be installed on previously untried hardware. No longer used in most recent developmental version of WW3 | N/A   | N/A | Obsolete |
-
+| switch | WW3                                                                                                                                             | owner | POC  | WW4  |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------- | ----- | ---- | ---- |
+| F90    | FORTRAN-90 style date and time capturing and program abort. No longer used in most recent developmental version of WW3                          | \---  | \--- | \--- |
+| DUM    | Dummy to be used if WAVEWATCH III is to be installed on previously untried hardware. No longer used in most recent developmental version of WW3 | \---  | \--- | \--- |
 ### A.2 Hardware Model and Parallel Approach:
 These two sets of “overlapping” switches are becoming obsolete by always compiling the code with MPI and only activating this as needed, and as MPI has historically become the only parallel technology used in WW3 (no option selection needed).
 
@@ -65,14 +64,15 @@ These two sets of “overlapping” switches are becoming obsolete by always com
 These represent two sets of switches with some shared switches between the groups. The second set of switches is secondary to the selection of program modules in the first set of switches, and, therefore, does not have a user-defined.
 
 **Primary selections about order of scheme and associated GFE alleviation:** Tentatively, we intend to build a systematic GSE alleviation into the governing equations rather than the numerical solutions, making most options here obsolete.
-| switch | WW3                                                                    | owner     | POC           | WW4                      |
-| ------ | ---------------------------------------------------------------------- | --------- | ------------- | ------------------------ |
-| PR0    | No propagation scheme / GSE alleviation used                           | Core Team | Code Managers | Option will be retained  |
-| PR1    | First order propagation scheme, no GSE alleviation                     | Core Team | Code Managers | Tentatively not ported   |
-| PR2    | Higher-order schemes with Booij and Holthuijsen (1987) GFE alleviation | Core Team | Code Managers | Tentatively not ported   |
-| PR3    | Higher-order schemes with Tolman (2002) averaging GFE alleviation.     | Core Team | Code Managers | Tentatively not ported   |
-| PR4    | Slot no longer used                                                    | \---      | \---          | \---                     |
-| PRX    | Template for user provided scheme                                      | Core Team | Code Managers | Option will be retained. |
+
+| switch | WW3                                                                    | owner     | POC           | WW4                                                             |
+| ------ | ---------------------------------------------------------------------- | --------- | ------------- | --------------------------------------------------------------- |
+| PR0    | No propagation scheme / GSE alleviation used                           | Core Team | Code Managers | Option will be retained                                         |
+| PR1    | First order propagation scheme, no GSE alleviation                     | Core Team | Code Managers | Tentatively not ported                                          |
+| PR2    | Higher-order schemes with Booij and Holthuijsen (1987) GFE alleviation | Core Team | Code Managers | Tentatively not ported                                          |
+| PR3    | Higher-order schemes with Tolman (2002) averaging GFE alleviation.     | Core Team | Code Managers | Tentatively not ported                                          |
+| PR4    | Slot no longer used                                                    | \---      | \---          | \---                                                            |
+| PRX    | Template for user provided scheme                                      | Core Team | Code Managers | Use of templates in new architecture has not yet been addressed |
 
 **Secondary selections, focusing on numerical approaches:** As these numerical approaches are associated with traditional structured grids, they are tentatively obsolete in WW4.
 
