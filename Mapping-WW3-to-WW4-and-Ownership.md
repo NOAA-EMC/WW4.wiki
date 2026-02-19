@@ -12,7 +12,7 @@
 [//]: # ( )
 [//]: # (Provide updates to the tables to the code managers rather than edit them here)
 [//]: # (Alternatively, ask for access to the google sheet to provide updates, and the code managers will update this page)
-[//]: # (We are using the <Table to Markdown> google tool to create markdown text from google sheets)
+[//]: # (We are using the https://tabletomarkdown.com/convert-spreadsheet-to-markdown/ tool to create markdown text from google sheets)
 [//]: # ( )
 [//]: # (***************************************************** )
 [//]: # (***           END OF EMBEDDED COMMENTS            *** )
@@ -20,7 +20,7 @@
 # Mapping WW3<sup>®</sup> to WW4<sup>TM</sup> (and ownership)
 
 <p align="right">
-Database version 1.1.0  dated December 11, 2025
+Database version 2.0.0  dated February 19, 2026
 </p>
 
 This page documents the ownership of options and tools from WW3 and how they map to WW4. This mapping is performed to help the development of WW4, in particular with respect to removing obsolete code and to consolidate options and tools. This page will be retained after the development of WW4 is reasonably mature in order to document for users where WW3 capabilities can or cannot be found, and what is not ported from WW3 to WW4. 
@@ -41,10 +41,10 @@ This section maps options (“switches”) from WW3 to their intended landing pl
 ### A.1 Machine dependent code:
 These switches are a holdover from much older versions of WW3 that were effectively obsolete and become even more so as we transition away from Fortran.
 
-| switch | WW3                                                                                  | owner     | POC           | WW4      |
-| ------ | ------------------------------------------------------------------------------------ | --------- | ------------- | -------- |
-| F90    | FORTRAN-90 style date and time capturing and program abort.                          | Core Team | Code Managers | Obsolete |
-| DUM    | Dummy to be used if WAVEWATCH III is to be installed on previously untried hardware. | Core Team | Code Managers | Obsolete |
+| switch | WW3                                                                                                                                             | owner | POC | WW4      |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------- | ----- | --- | -------- |
+| F90    | FORTRAN-90 style date and time capturing and program abort. No longer used in most recent developmental version of WW3                          | N/A   | N/A | Obsolete |
+| DUM    | Dummy to be used if WAVEWATCH III is to be installed on previously untried hardware. No longer used in most recent developmental version of WW3 | N/A   | N/A | Obsolete |
 
 ### A.2 Hardware Model and Parallel Approach:
 These two sets of “overlapping” switches are becoming obsolete by always compiling the code with MPI and only activating this as needed, and as MPI has historically become the only parallel technology used in WW3 (no option selection needed).
