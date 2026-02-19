@@ -20,7 +20,7 @@
 # Mapping WW3<sup>®</sup> to WW4<sup>TM</sup> (and ownership)
 
 <p align="right">
-Database version 2.3.0  dated February 19, 2026
+Database version 2.4.0  dated February 19, 2026
 </p>
 
 This page documents the ownership of options and tools from WW3 and how they map to WW4. This mapping is performed to help the development of WW4, in particular with respect to removing obsolete code and to consolidate options and tools. This page will be retained after the development of WW4 is reasonably mature in order to document for users where WW3 capabilities can or cannot be found, and what is not ported from WW3 to WW4. 
@@ -143,13 +143,13 @@ STAB _n_ switches are optional and additional to corresponding ST _n_ switch:
 
 ### A.9 Selection of term for damping by sea ice:
 
-| switch | WW3                                    | owner     | POC           | WW4                     |
-| ------ | -------------------------------------- | --------- | ------------- | ----------------------- |
-| IC0    | No damping by sea ice                  | Core Team | Code Managers | Option will be retained |
-| IC1    | Simple formulation                     | TBD       | TBD           | TBD                     |
-| IC2    | Liu et al. formulation                 | TBD       | TBD           | TBD                     |
-| IC3    | Wang and Shen formulation              | TBD       | TBD           | TBD                     |
-| IC4    | Frequency-dependent damping by sea ice | TBD       | TBD           | TBD                     |
+| switch | WW3                                    | owner        | POC             | WW4                                                 |
+| ------ | -------------------------------------- | ------------ | --------------- | --------------------------------------------------- |
+| IC0    | No damping by sea ice                  | Core Team    | Code Managers   | Option will be retained                             |
+| IC1    | Simple formulation                     | NRL          | Erick Rogers    | TBD (no? can be emulated by IC4 but is trivil code) |
+| IC2    | Liu et al. formulation                 | Ifremer/LOPS | Fabrice Ardhuin | Option will be retained                             |
+| IC3    | Wang and Shen formulation              | NRL          | Erick Rogers    | TBD (no?)                                           |
+| IC4    | Frequency-dependent damping by sea ice | NRL          | Erick Rogers    | Option will be retained                             |
 
 ### A.10 Selection of term for scattering by sea ice:
 
