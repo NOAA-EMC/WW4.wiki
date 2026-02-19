@@ -20,7 +20,7 @@
 # Mapping WW3<sup>®</sup> to WW4<sup>TM</sup> (and ownership)
 
 <p align="right">
-Database version 2.1.0  dated February 19, 2026
+Database version 2.2.0  dated February 19, 2026
 </p>
 
 This page documents the ownership of options and tools from WW3 and how they map to WW4. This mapping is performed to help the development of WW4, in particular with respect to removing obsolete code and to consolidate options and tools. This page will be retained after the development of WW4 is reasonably mature in order to document for users where WW3 capabilities can or cannot be found, and what is not ported from WW3 to WW4. 
@@ -76,12 +76,12 @@ These represent two sets of switches with some shared switches between the group
 
 **Secondary selections, focusing on numerical approaches:** As these numerical approaches are associated with traditional structured grids, they are tentatively obsolete in WW4.
 
-| switch | WW3                                   | owner         | POC            | WW4                     |
-| ------ | ------------------------------------- | ------------- | -------------- | ----------------------- |
-| PR0    | No propagation scheme used            | Core Team     | Code Managers  | Option will be retained |
-| PR1    | First-order propagation scheme        | NCEP          | Hendrik Tolman | Tentatively not ported  |
-| UNO    | Second-order (UNO) propagation scheme | UK Met Office | TBD            | Tentatively not ported  |
-| UQ     | Third-order (UQ) propagation scheme   | NCEP          | Hendrik Tolman | Tentatively not ported  |
+| switch | WW3                                   | owner      | POC            | WW4                     |
+| ------ | ------------------------------------- | ---------- | -------------- | ----------------------- |
+| PR0    | No propagation scheme used            | Core Team  | Code Managers  | Option will be retained |
+| PR1    | First-order propagation scheme        | NCEP       | Hendrik Tolman | Tentatively not ported  |
+| UNO    | Second-order (UNO) propagation scheme | Met Office | Jian-Guo Li    | TBD                     |
+| UQ     | Third-order (UQ) propagation scheme   | NCEP       | Hendrik Tolman | Tentatively not ported  |
 
 ### A.4 Flux Computation
 
