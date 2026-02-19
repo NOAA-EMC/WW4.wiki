@@ -20,7 +20,7 @@
 # Mapping WW3<sup>®</sup> to WW4<sup>TM</sup> (and ownership)
 
 <p align="right">
-Database version 2.2.0  dated February 19, 2026
+Database version 2.3.0  dated February 19, 2026
 </p>
 
 This page documents the ownership of options and tools from WW3 and how they map to WW4. This mapping is performed to help the development of WW4, in particular with respect to removing obsolete code and to consolidate options and tools. This page will be retained after the development of WW4 is reasonably mature in order to document for users where WW3 capabilities can or cannot be found, and what is not ported from WW3 to WW4. 
@@ -105,41 +105,41 @@ These represent two sets of switches with some shared switches between the group
 ### A.6 Selection of input and dissipation
 STAB _n_ switches are optional and additional to corresponding ST _n_ switch:
 
-| switch | WW3                                                                 | owner     | POC            | WW4                     |
-| ------ | ------------------------------------------------------------------- | --------- | -------------- | ----------------------- |
-| ST0    | No input and dissipation used                                       | Core Team | Code Managers  | Option will be retained |
-| ST1    | WAM cycle 3 physics                                                 | NCEP      | Hendrik Tolman | TBD (no ?)              |
-| ST2    | Tolman and Chlikov (1996)                                           | NCEP      | Hendrik Tolman | TBD (no ?)              |
-| STAB0  | No stability correction. Compatible with any ST_n \_ package        | Core Team | Code Managers  | Option will be retained |
-| STAB2  | Enable stability correction fot ST2 only                            | NCEP      | Hendrik Tolman | Same as ST2             |
-| ST3    | WAM cycle 4 and variants                                            | TBD       | TBD            | TBD                     |
-| STAB3  | Stability correction from Adballa and Bidlot (2002) for ST3 and ST4 | TBD       | TBD            | TBD                     |
-| ST4    | Ardhuin et al (2010)                                                | TBD       | TBD            | TBD                     |
-| ST5    | Slot no longer used                                                 | \---      | \---           | \---                    |
-| ST6    | BYDRZ source term package                                           | TBD       | TBD            | TBD                     |
+| switch | WW3                                                                 | owner        | POC             | WW4                     |
+| ------ | ------------------------------------------------------------------- | ------------ | --------------- | ----------------------- |
+| ST0    | No input and dissipation used                                       | Core Team    | Code Managers   | Option will be retained |
+| ST1    | WAM cycle 3 physics                                                 | NCEP         | Hendrik Tolman  | TBD (no ?)              |
+| ST2    | Tolman and Chlikov (1996)                                           | NCEP         | Hendrik Tolman  | TBD (no ?)              |
+| STAB0  | No stability correction. Compatible with any ST_n \_ package        | Core Team    | Code Managers   | Option will be retained |
+| STAB2  | Enable stability correction fot ST2 only                            | NCEP         | Hendrik Tolman  | Same as ST2             |
+| ST3    | WAM cycle 4 and variants                                            | Ifremer/LOPS | Fabrice Ardhuin | TBD                     |
+| STAB3  | Stability correction from Adballa and Bidlot (2002) for ST3 and ST4 | Ifremer/LOPS | Fabrice Ardhuin | TBD                     |
+| ST4    | Ardhuin et al (2010)                                                | Ifremer/LOPS | Fabrice Ardhuin | Option will be retained |
+| ST5    | Slot no longer used                                                 | \---         | \---            | \---                    |
+| ST6    | BYDRZ source term package                                           | Uni Melb     | Alex Babanin    | Option will be retained |
 
 ### A.7 Selection of nonlinear interactions:
 
-| switch | WW3                                  | owner               | POC            | WW4                     |
-| ------ | ------------------------------------ | ------------------- | -------------- | ----------------------- |
-| NL0    | No nonlinear interactions used       | Core Team           | Code Managers  | Option will be retained |
-| NL1    | Discrete interaction approximation   | NCEP                | Hendrik Tolman | TBD (yes?)              |
-|        | Gaussian Quadrature Method           | TBD                 | TBD            | TBD                     |
-| NL2    | Exact interaction approximation      | Gerbrant v. Vledder | N/A            | Would need new owner    |
-| NL3    | Generalized Multiple \\dia\\ (\\gmd) | NCEP                | Hendrik Tolman | TBD (yes?)              |
-| NL4    | Two-scale approximation (TSA)        | TBD                 | TBD            | TBD                     |
+| switch | WW3                                  | owner                 | POC             | WW4                     |
+| ------ | ------------------------------------ | --------------------- | --------------- | ----------------------- |
+| NL0    | No nonlinear interactions used       | Core Team             | Code Managers   | Option will be retained |
+| NL1    | Discrete interaction approximation   | NCEP                  | Hendrik Tolman  | TBD (yes?)              |
+|        | Gaussian Quadrature Method           | LOPS                  | Fabrice Ardhuin | Option will be retained |
+| NL2    | Exact interaction approximation      | Gerbrant v. Vledder ♱ | N/A             | Would need new owner    |
+| NL3    | Generalized Multiple \\dia\\ (\\gmd) | NCEP                  | Hendrik Tolman  | TBD (yes?)              |
+| NL4    | Two-scale approximation (TSA)        | TBD                   | TBD             | TBD                     |
 
 ### A.8 Selection of bottom friction:
 
-| switch | WW3                                                | owner     | POC            | WW4                     |
-| ------ | -------------------------------------------------- | --------- | -------------- | ----------------------- |
-| BT0    | No bottom friction used                            | Core Team | Code Managers  | Option will be retained |
-| BT1    | JONSWAP bottom friction formulation                | NCEP      | Hendrik Tolman | TBD (yes?)              |
-| BT2-3  | Slots no longer used                               | \---      | \---           | \---                    |
-| BT4    | SHOWEX bottom friction formulation                 | TBD       | TBD            | TBD                     |
-| BT5-7  | Slots have never been used                         | \---      | \---           | \---                    |
-| BT8    | Dalrymple and Liu formulation (fluid mud seafloor) | TBD       | TBD            | TBD                     |
-| BT9    | Ng formulation (fluid mud seafloor                 | TBD       | TBD            | TBD                     |
+| switch | WW3                                                | owner        | POC             | WW4                     |
+| ------ | -------------------------------------------------- | ------------ | --------------- | ----------------------- |
+| BT0    | No bottom friction used                            | Core Team    | Code Managers   | Option will be retained |
+| BT1    | JONSWAP bottom friction formulation                | NCEP         | Hendrik Tolman  | TBD (yes?)              |
+| BT2-3  | Slots no longer used                               | \---         | \---            | \---                    |
+| BT4    | SHOWEX bottom friction formulation                 | Ifremer/LOPS | Fabrice Ardhuin | Option will be retained |
+| BT5-7  | Slots have never been used                         | \---         | \---            | \---                    |
+| BT8    | Dalrymple and Liu formulation (fluid mud seafloor) | NRL          | Erick Rogers    | TBD (no?)               |
+| BT9    | Ng formulation (fluid mud seafloor                 | NRL          | Erick Rogers    | TBD (no?)               |
 
 ### A.9 Selection of term for damping by sea ice:
 
