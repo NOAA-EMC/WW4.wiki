@@ -2,7 +2,7 @@
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
 </p>
 
-# WW4 User Guide 
+# WW4 Documentation 
 
 At this stage of development of WW4 this page is a placeholder only.
 

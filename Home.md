@@ -4,22 +4,22 @@
 
 # Welcome to the WAVEWATCH IV<sup> TM</sup> portal!
 
-WAVEWATCH IV (commonly abbreviated as WW4<sup> TM</sup>) is a community wind wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics. It is being developed as a software modernization project for WAVEWATCH III, and as such the next step in a nearly 4 decade journey of WAVEWATCH wind wave models. For a history of these models up to the present version III see [Tolman (2025)](https://doi.org/10.1175/BAMS-D-24-0223.1). For more info see the [About WW4 page](https://github.com/NOAA-EMC/WW4/wiki/About). For some technical information about the wiki page see the [About the wiki page](About-the-wiki).
+WAVEWATCH IV (commonly abbreviated as WW4<sup> TM</sup>) is a community wind wave modeling framework that includes the latest scientific advancements in the field of third-generation wind-wave modeling and dynamics. It is being developed as a software modernization project for WAVEWATCH III, and as such the next step in a nearly 4 decade journey of WAVEWATCH wind wave models. For a history of these models up to the present version III see [Tolman (2025)](https://doi.org/10.1175/BAMS-D-24-0223.1). For more info see the [About WW4 page](https://github.com/NOAA-EMC/WW4/wiki/About). For some technical information about the wiki page see the [About the wiki page](About-the-wiki).
 
 ## Present status of WAVEWATCH IV   
 
 <p align="center"> *** UNDER CONSTRUCTION *** </p>
  
-WW4 is still in the very early stages of development. A public repository and wiki portal have been started up at this stage of development to address Intellectual Property and Governance issues from the start, and to have a clean way to work with our core developers from the start. Check in to this portal for regular updates.
+WW4 is still in the very early stages of development. A public repository and wiki portal have been started up at this stage of development to address Intellectual Property and Governance issues from the start, and to have a clean way to work with our core developers from the start. Phase I of this project is documented in [Tolman (2025)](https://doi.org/10.25923/h7j3-1h25). A Phase II report is under review, and is expected to be publised in April 2026. Check in to this portal for the most recent updates.
 
 <p align="center"> *** UNDER CONSTRUCTION *** </p>
 
-Check the [announcements section](https://github.com/NOAA-EMC/WW4/discussions/categories/announcements) of the Discussions page for up to date information of the status of WW4. Check the [Discussions](Discussions) page for how we use this GitHub feature to communicate with the WW4 community.
+Check the [announcements section](https://github.com/NOAA-EMC/WW4/discussions/categories/announcements) of the Discussions page for up to date information of the status of WW4. Check the [Discussions](Discussions) page for how we use this GitHub feature to communicate amongst the WW4 community.
 
 
 ## Running WAVEWATCH IV
 
-To help you run WW4, we will provide a [Quick Start Guide](Quick-Start-for-Users) and a [User Guide](User-Guide) within this wiki. These links will point to stub pages until the model is sufficiently mature for such pages to become relevant.
+To help you run WW4, we will provide a [Quick Start Guide](Quick-Start-for-Users) and a [User Guide](User-Guide) as part of this wiki. These links will point to stub pages until the model is sufficiently mature for such pages to become relevant.
 Additional help can be obtained from the [FAQ page](FAQ), and from the broader community though our [discussion page](Discussions)
 
 ## Contributing to WAVEWATCH IV
