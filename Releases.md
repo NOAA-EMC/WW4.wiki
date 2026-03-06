@@ -4,7 +4,7 @@
 
 # WW4 RELEASES page
 
-At this stage of development of WW4 this page is a placeholder only.
+There are presently no formal releases of WAVEWATCH IV. The first formal release will be associated with reaching WW4's Initial Operational Capability (IOC)
 
 # 
 <p align="right">
