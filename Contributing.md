@@ -137,7 +137,7 @@ Note again that the GitFlow approach described here is operating within a single
 
 * Step 4: _Add `Remotes`  to enable management across repositories_
 Remotes are GitHub repositories that are linked to your local copy. A first remote `origin` is automatically created when you clone a repository, linking your local copy to the fork you created in your GitHub account. You can keep your local copy synced with your fork and vice-versa by simply using commands such as `git pull` to sync the local copy with the fork, or `git push` the other way around. That is enabled by creating a remote link within your local copy that points to the `upstream` repository
-     - `git remote add upstream https://github.com/NOAA-EMC/WW3`
+     - `git remote add upstream https://github.com/NOAA-EMC/WW4`
 
 #### 3.2 _Developing code while staying up to date with the repository_
 
@@ -183,7 +183,7 @@ Once you have created your feature or bugfix branch as described above, a typica
   `git add <some files>`
 
   - Commit changes locally in your `cloned` repository
-     - Use a commit message in the form "`branch name`>: [description of changes]":  
+     - Use a commit message in the form "<`branch name`>: [`description of changes`]":  
     `git commit -m "<branch name>: [description of changes and files affected]"`
 
 * Push changes to your GitHub fork  
@@ -193,7 +193,7 @@ Once you have created your feature or bugfix branch as described above, a typica
 
 Once your project reaches maturity, reintegration in the main WW4 repository makes it available to everyone. This is done using a `Pull Request`.
 
-Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main code managers. Before you submit a pull request, make sure to verify if your changes satisfy our [checklist for a developer submitting pull requests](Pull-Request-Checklist). When you get to that point, follow the [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork):guidelines:
+Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main code managers. Before you submit a pull request, make sure to verify if your changes satisfy our [checklist for a developer submitting pull requests](Pull-Request-Checklist). When you get to that point, follow the [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork) guidelines
 
 * Using your browser, navigate to the original repository you created your fork from.
 
