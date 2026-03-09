@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/NOAA-EMC/WW4/wiki/Home">
-    <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="Home" height="50">
+    <img src="https://img.icons8.com/material-outlined/48/home--v2.png" alt="Home" height="50">
   </a>
   <br>
   [[About]] &nbsp; [[About-the-wiki]]
