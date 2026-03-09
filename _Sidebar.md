@@ -8,11 +8,15 @@
 
 ---
 
-<p align="center"> [[Ownership]] </p>
-[[Mapping-WW3-to-WW4-and-Ownership]]
-[[WW4-Ownership-Tables]]
-
----
+<p align="center">
+  <img src="https://img.icons8.com/material-outlined/48/shield.png" alt="Ownership" height="50">
+  <br>
+  [[Ownership]]
+  <br>
+  [[Mapping-WW3-to-WW4-and-Ownership]]
+  <br>
+  [[WW4-Ownership-Tables]]
+</p>---
 
 <p align="center"> [[Contributing]] </p>
 [[Coding-Standards]]
