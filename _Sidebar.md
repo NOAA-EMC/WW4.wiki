@@ -9,20 +9,22 @@
 ---
 
 <p align="center">
-  <img src="https://img.icons8.com/material-outlined/48/shield.png" alt="Ownership" height="50">
-  <br>
   [[Ownership]]
   <br>
   [[Mapping-WW3-to-WW4-and-Ownership]]
   <br>
   [[WW4-Ownership-Tables]]
-</p>---
+</p>
 
-<p align="center"> [[Contributing]] </p>
-[[Coding-Standards]]
-[[Documentation-Standards]]
-[[Automated-Testing]]
-[[Pull-Request-Template]]
+---
+
+<p align="center">
+  [[Contributing]]
+  <br>
+  [[Coding-Standards]] &nbsp; [[Documentation-Standards]]
+  <br>
+  [[Automated-Testing]] &nbsp; [[Pull-Request-Template]]
+</p>
 
 ---
 
@@ -31,3 +33,7 @@
 [[Discussions]]
 
 ---
+
+<p align="center"> [[FAQ]] </p>
+[[Tools]]
+[[Releases]]
