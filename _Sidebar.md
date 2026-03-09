@@ -1,16 +1,16 @@
-[[Home]]
+<p align="center"> [[Home]] </p>
 [[About]]
 [[About-the-wiki]]
 
 ---
 
-[[Ownership]]
+<p align="center"> [[Ownership]] </p>
 [[Mapping-WW3-to-WW4-and-Ownership]]
 [[WW4-Ownership-Tables]]
 
 ---
 
-[[Contributing]]
+<p align="center"> [[Contributing]] </p>
 [[Coding-Standards]]
 [[Documentation-Standards]]
 [[Automated-Testing]]
@@ -18,12 +18,12 @@
 
 ---
 
-[[Quick-Start-for-Users]]
+<p align="center"> [[Quick-Start-for-Users]] </p>
 [[Documentation]]
 [[Discussions]]
 
 ---
 
-[[FAQ]]
+<p align="center"> [[FAQ]] </p>
 [[Tools]]
 [[Releases]]
