@@ -8,18 +8,7 @@ When providing code for WW4 it will be required to provide documentation as anno
 
 System documentation will be exclusively online and directly associated with and maintained with doxigen in the repository. All additional documentation such as a traditional manual and quick start guide will be published in wiki format as part of the repository, and some of these may be published as traditional pdf (or even LaTeX) based documents, in particular for formal model releases. The latter decision will be made as the code reaches maturity for its first release.
 
-<p align="center">
-*** Add an example of mandatory doxigen tags in each routine. ***
-</p>
-
-<p align="center">
-*** Describe how this will be enforced through ctest and interactive code review. ***
-</p>
-
-<p align="center">
-*** Describe how to run `doxygen` ***
-</p>
-
+Presently we are not enforcing `doxygen` documentation standards within the GitHub workflow. We intend to do so once we have a more mature approach for online WW4 documentation.  Note that the required documentation with `doxygen` is outlined in the [AGENTS.md](../AGENTS.md) file in the root directory of the repository. 
 
 # 
 <p align="right">
