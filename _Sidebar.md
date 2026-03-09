@@ -28,12 +28,14 @@
 
 ---
 
-<p align="center"> [[Quick-Start-for-Users]] </p>
-[[Documentation]]
-[[Discussions]]
+<p align="center">
+  [[Quick-Start-for-Users]]
+  <br>
+  [[Documentation]] &nbsp; [[Discussions]]
+</p>
 
 ---
 
-<p align="center"> [[FAQ]] </p>
-[[Tools]]
-[[Releases]]
+<p align="center">
+  [[FAQ]] &nbsp; [[Tools]] &nbsp; [[Releases]]
+</p>
