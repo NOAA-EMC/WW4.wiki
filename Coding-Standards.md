@@ -8,7 +8,7 @@ In WW4, code formatting and coding standards are fist and foremost implemented a
 
 _`A linter is a tool that analyzes source code to identify potential errors, stylistic inconsistencies, and code smells. It helps developers improve code quality, maintainability, and security by flagging issues before they become problems in production.`_
 
-For this purpose WW4 has adopted [Clang ](https://clang.llvm.org/) (`clang-format` and `cppcheck`), which is integrated in the GitHub workflow by adding the file `linting_cpp.yml` to the `github/workflow` directory. When using Agentic AI for code development (e.g. [Jules](https://jules.google.com/) from Google, linting using `Clang` is also automated when using the linter settings in the `AGENTS.md` file in the root directory of the repository.
+For this purpose WW4 has adopted [Clang ](https://clang.llvm.org/) (`clang-format` and `cppcheck`), which is integrated in the GitHub workflow by adding the file `linting_cpp.yml` to the `github/workflow` directory. When using Agentic AI for code development (e.g. [Jules](https://jules.google.com/) from Google, linting using `Clang` is also automated when using the linter settings in the [AGENTS.md](../AGENTS.md) file in the root directory of the repository.
 
 Final but important note: whereas we aim to automate most of this, we still enforce a human review of each pull request to the authoritative repository, which may result in additional formatting or linting requests.
 
