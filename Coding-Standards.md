@@ -4,7 +4,11 @@
 
 # Welcome to the WW4 Coding Standards page
 
-At this stage of development of WW4 this page is a placeholder only.
+In WW4, code formatting and coding standards are fist and foremost implemented and enforced by using objective code formation and code quality assessment by using a prescribed `linter`. For those of you not familiar with linters, this is the AI (Gemini) definition of a linter:
+
+_`A linter is a tool that analyzes source code to identify potential errors, stylistic inconsistencies, and code smells. It helps developers improve code quality, maintainability, and security by flagging issues before they become problems in production.`_
+
+For this purpose WW4 has adopted [Clang ](https://clang.llvm.org/) (`clang-format` and `cppcheck`), which is integrated in the GitHub workflow by adding the file `linting_cpp.yml` to the `github/workflow` directory. When using Agentic AI for code development (e.g. [Jules](https://jules.google.com/) from Google, linting using `Clang` is also automated when using the linter settings in the [AGENTS.md](https://github.com/NOAA-EMC/WW4//AGENTS.md) file in the root directory of the repository.
 
 # 
 <p align="right">
