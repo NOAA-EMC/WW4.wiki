@@ -4,7 +4,18 @@
 
 # WW4 Documentation 
 
-At this stage of development of WW4 this page is a placeholder only.
+At this stage of development of WW4, we have included `doxygen` tags to all source code files, but we have not yet created comprehensive documentation. Once WW4 is sufficiently mature, we intent to provide
+
+- [A: User Documentation](#a-user-documentation)
+- [B: System Documentation](#b-system-documentation)
+
+## A: User Documentation
+
+We have not yet made decisions regarding  the format of the user documentation.
+
+## B: System Documentation
+
+Once sufficiently mature, the system documentation will be fully online and automatically generated / updated as part of a GitHub workflow.
 
 # 
 <p align="right">
