@@ -2,10 +2,31 @@
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/WW4_banner.jpg" alt="WW4 banner" height="100">
 </p>
 
-# Welcome to the WW4 FAQ page
+# Welcome to the WW4<sup>TM</sup> FAQ page
 
-At this stage of development of WW4 this page is a placeholder only.
+This page is a collection of frequently asked questions from WW4 users and developers.
 
+## Index
+
+General:
+
+- [How to cite WAVEWATCH IV<sup>TM</sup>](https://github.com/NOAA-EMC/WW4/wiki/FAQ#how-to-cite-wavewatch-iv)
+
+Placeholder:
+
+- Placeholder
+
+##
+
+## How to cite WAVEWATCH IV
+
+Presently there is no peer reviewed core reference or a published manual for WW4<sup>TM</sup>. Until such documents become available, please use the progress report(s) of the development project ([Tolman 2025](https://doi.org/10.25923/h7j3-1h25), Tolman 2026) as citation for WW4.
+Please consult the [TRADEMARK.md](/TRADEMARK.md) page on how to acknowledge the WAVEWATCH trademarks. 
+Note that WAVEWATCH is originally an acronym, and should therefore always be fully capitalized.
+
+ - Tolman, H. L., 2025: _The WAVEWATCH III<sup>&reg;</sup> Software Modernization Project: Phase I report_, NOAA NCEP Office Note **525**, 30 pp. + Appendices,  DOI: [10.25923/h7j3-1h25](https://doi.org/10.25923/h7j3-1h25).
+
+ - Tolman, H. L., 2026: _The WAVEWATCH IV TM Project: Phase II report_, NOAA NCEP Office Note, In Preparation, tentatively scheduled for publication in April.
 # 
 <p align="right">
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
