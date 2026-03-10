@@ -11,6 +11,7 @@ This page is a collection of frequently asked questions from WW4 users and devel
 General:
 
 - [How to cite WAVEWATCH IV<sup>TM</sup>](https://github.com/NOAA-EMC/WW4/wiki/FAQ#how-to-cite-wavewatch-iv)
+- [How to cite WAVEWATCH in general](https://github.com/NOAA-EMC/WW4/wiki/FAQ#how-to-cite-wavewatch-in-general)
 
 Placeholder:
 
@@ -20,13 +21,30 @@ Placeholder:
 
 ## How to cite WAVEWATCH IV
 
-Presently there is no peer reviewed core reference or a published manual for WW4<sup>TM</sup>. Until such documents become available, please use the progress report(s) of the development project ([Tolman 2025](https://doi.org/10.25923/h7j3-1h25), Tolman 2026) as citation for WW4.
+Presently there is no peer reviewed foundational reference or a published manual for WW4<sup>TM</sup>. Until such documents become available, please use the progress report(s) of the development project ([Tolman 2025](https://doi.org/10.25923/h7j3-1h25), Tolman 2026) as citation for WW4.
 Please consult the [TRADEMARK.md](/TRADEMARK.md) page on how to acknowledge the WAVEWATCH trademarks. 
 Note that WAVEWATCH is originally an acronym, and should therefore always be fully capitalized.
 
  - Tolman, H. L., 2025: _The WAVEWATCH III<sup>&reg;</sup> Software Modernization Project: Phase I report_, NOAA NCEP Office Note **525**, 30 pp. + Appendices,  DOI: [10.25923/h7j3-1h25](https://doi.org/10.25923/h7j3-1h25).
 
  - Tolman, H. L., 2026: _The WAVEWATCH IV TM Project: Phase II report_, NOAA NCEP Office Note, In Preparation, tentatively scheduled for publication in April.
+
+## How to cite WAVEWATCH in general
+
+How WAVEWATCH is cited depends on where it is cited. If reference is made to the scientific and technological development associated with the model, it is common practice to use a foundational reference to the model. If results of the model are used, it is common practice to refer to the manual of the model version that is used (often together with the origins foundational reference). The following are considered to be the foundational references to WAVEWATCH and version II through IV.
+
+ - Tolman, H. L., 1991: A third-generation model for wind waves on slowly varying, unsteady and inhomogeneous depths and currents. _J. Phys. Oceanogr._, **21**, 782-797.
+ - Tolman, H. L., 1992:  Effects of numerics on the physics in a third-generation wind-wave model. _J. Phys. Oceanogr._, **22**, 1095-1111.
+ - Tolman, H. L., B. Balasubramaniyan,  L. D. Burroughs, D. V. Chalikov, Y. Y. Chao, H. S. Chen, and V. M. Gerald, 2002:  Development and implementation of wind generated  ocean surface wave models at NCEP.  _Weather and Forecasting_,  **17**, 311-333.
+ - There is no foundational reference for WAVEWATCH IV yet.
+
+No manuals have been published with WAVEWATCH and WAVEWATCH  II, and manuals are not yet available for WW4. The most recent manual of WW3 is
+
+ - WW3DG, 2019: _User Manual and System Documentation of WAVEWATCH III version 6.07, The WAVEWATCH III Development Group,_ Tech. Note, 326 pp. + Appendices, NOAA/NWS/NCEP/MMAB.
+
+Please consult the [TRADEMARK.md](/TRADEMARK.md) page on how to acknowledge the WAVEWATCH trademarks. 
+Note that WAVEWATCH is originally an acronym, and should therefore always be fully capitalized.
+
 # 
 <p align="right">
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
