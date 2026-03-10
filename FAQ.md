@@ -19,7 +19,7 @@ Placeholder:
 
 ##
 
-## How to cite WAVEWATCH IV
+## How to cite WAVEWATCH IV<sup>TM</sup>
 
 Presently there is no peer reviewed foundational reference or a published manual for WW4<sup>TM</sup>. Until such documents become available, please use the progress report(s) of the development project ([Tolman 2025](https://doi.org/10.25923/h7j3-1h25), Tolman 2026) as citation for WW4.
 Please consult the [TRADEMARK.md](/TRADEMARK.md) page on how to acknowledge the WAVEWATCH trademarks. 
