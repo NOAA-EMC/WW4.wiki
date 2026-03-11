@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://github.com/NOAA-EMC/WW4/wiki/Home">
-    <img src="https://img.icons8.com/material-outlined/48/home--v2.png" alt="Home" height="50">
-  </a>
+  [[Home]]
   <br>
   [[About]] &nbsp; [[About-the-wiki]]
 </p>
@@ -29,12 +27,8 @@
 ---
 
 <p align="center">
-  [[Quick-Start-for-Users]]
-  <br>
-  [[Documentation]] &nbsp; [[Discussions]]
+  [[Documentation]] &nbsp; [[Quick-Start-for-Users]] &nbsp; [[Discussions]]
 </p>
-
----
 
 <p align="center">
   [[FAQ]] &nbsp; [[Tools]] &nbsp; [[Releases]]
