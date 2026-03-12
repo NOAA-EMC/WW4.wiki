@@ -1,5 +1,8 @@
+
 <p align="center">
-  [[Home]]
+   <a href="https://github.com/NOAA-EMC/WW4/wiki/Home">
+      <img src="https://github.com/NOAA-EMC/WW4/wiki/images/Home.jpg" alt="WW4 wiki home" height="75">
+    </a>
   <br>
   [[About]] &nbsp; [[About-the-wiki]]
 </p>
