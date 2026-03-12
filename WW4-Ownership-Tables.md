@@ -19,7 +19,7 @@
 # Welcome to the WW4<sup>TM</sup> Ownership Tables page
 
 <p align="right">
-Database version 1.0.0  dated March 9, 2026
+Database version 1.0.1  dated March 12, 2026
 </p>
 
 This page documents the ownership of code  is  WW4. At these initial stages of development of WW4 the tables below only point to code and its ownership. When appropriate, the relationship of code to compile time and run time options will be added.
@@ -55,10 +55,11 @@ At the present stage of development of WW4 this is a placeholder only.
 
 This last section of this wiki page covers the general service routines of WW4. You can find these files in the directories called `ww4_utils`
 
-| file            | content                                                                                                                                                 | owner | POC     |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- | ------- |
-| memory_utils    | A single routine to track current memory use of unning program. Note that the present code is set up for Linux only.                                    | NWS   | Hendrik |
-| time_management | A set of routines managind data and time, as well as various calendar options. Also incudes routine to capture model run time and present date and ime. | NWS   | Hendrik |
+| file            | content                                                                                                                                                    | owner | POC            |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- | -------------- |
+| memory_utils    | A single routine to track current memory use of a program. Note that the present code is set up for Linux only.                                            | NWS   | Hendrik Tolman |
+| time_management | A set of routines managing data and time, as well as various calendar options. It also incudes routine to capture model run time and present date and ime. | NWS   | Hendrik Tolman |
+
 # 
 <p align="right">
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
