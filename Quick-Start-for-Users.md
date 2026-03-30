@@ -23,19 +23,19 @@ Following common practice in operations, we will use formal releases of these li
 
 ## Using a preset configuration of WW4
 
-If you want to use a preset configuration named `<PRESET>` of WW4 by using a `ww4_compile_config.,<PRESET>.yml` configuration from the `templates` directory, you can compile  WW4 with a single command run from the root directory of your clone as
+If you want to use a preset configuration named `<PRESET>` of WW4 by using a `ww4_compile_config.<PRESET>.yml` configuration from the `templates` directory, you can compile  WW4 with a single command run from the root directory of your clone as
 
 `./tools/ww4_compile –preset <PRESET>`
 
-Check the templates directory for available preset configurations.
+Check the [templates](https://github.com/NOAA-EMC/WW4/tree/develop/templates) directory for available preset configurations.
 
 ## Set up your model environment interactively
 
-From the root directory of your clone start the interactive setup of WW4 by running
+If you are working on the WW4 code, you may want to set the compile environment interactively. To do this, go to the root directory of your clone and start the interactive setup of WW4 by running
 
 ` ./tools/ww4_setup`
 
-which will attempt to set up the environment including compilers and compile options. After this command has been run once, the tools directory will be added to the search path in your default shel script setup, and the tool can be called without providing a directory path.
+which will attempt to set up the environment including compilers and compile options. After this command has been run once, the tools directory will be added to the search path in your default shell script setup, and the tool can be called without providing a directory path.
 
 ## Compile the code interactively
 
