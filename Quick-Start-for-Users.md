@@ -21,13 +21,30 @@ Where `<version>` is the version number of the public release. Previous versions
 We intend to lean heavily on well-supported community libraries for WW4, moving away from more traditional locally supported  libraries from operational centers. Under consideration are `Kokkos`, `NetCDF`, `GRIB`, `Zarr`, and `YAML` libraries. 
 Following common practice in operations, we will use formal releases of these libraries only. Tentatively, we intend to keep local copies of these libraries to assure that library use does not interfere with off-line work on WW4.
 
-## Set up your model environment
+## Using a preset configuration of WW4
 
-At the present stage of the development WW4 is not quite mature enough to provide this information.
+If you want to use a preset configuration named `<PRESET>` of WW4 by using a `ww4_compile_config.,<PRESET>.yml` configuration from the `templates` directory, you can compile  WW4 with a single command run from the root directory of your clone as
 
-## Compile the code
+`./tools/ww4_compile –preset <PRESET>`
 
-At the present stage of the development WW4 is not quite mature enough to provide this information.
+Check the templates directory for available preset configurations.
+
+## Set up your model environment interactively
+
+From the root directory of your clone start the interactive setup of WW4 by running
+
+` ./tools/ww4_setup`
+
+which will attempt to set up the environment including compilers and compile options. After this command has been run once, the tools directory will be added to the search path in your default shel script setup, and the tool can be called without providing a directory path.
+
+## Compile the code interactively
+
+After the setup of WW4 is completed, the code can be compiled interactively by running
+
+` ./tools/ww4_compile`
+
+For compile options see the the [README](/NOAA-EMC/WW4/blob/develop/tools/README.md) file in the [WW4 Tools Directory](https://github.com/NOAA-EMC/WW4/tree/develop/tools).
+
 
 ## And the some ....
 
