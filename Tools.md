@@ -4,9 +4,9 @@
 
 # WW4 TOOLS page
 
-WW4 has several tools to help with installing and compiling WW4, as well as several developer tools.These tools can be found in the [NOAA-EMC/WW4/tools](https://github.com/NOAA-EMC/WW4/tools) directory of the authoritative repository. 
+WW4 has several tools to help with installing and compiling WW4, as well as several developer tools.These tools can be found in the [NOAA-EMC/WW4/tools](./tools) directory of the authoritative repository. 
 
-Because the number of tools is relatively small, and to assure that there is a single authoritative documentation of these tools, these tools are documented in the [README](https://github.com/NOAA-EMC/WW4/tools/README.md)file of the tools page rather than in this wiki page. 
+Because the number of tools is relatively small, and to assure that there is a single authoritative documentation of these tools, these tools are documented in the [README](./tools/README.md) file of the tools page rather than in this wiki page. 
 
 # 
 <p align="right">
