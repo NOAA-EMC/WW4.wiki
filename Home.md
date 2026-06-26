@@ -10,7 +10,7 @@ WAVEWATCH IV (commonly abbreviated as WW4<sup> TM</sup>) is a community wind wav
 
 <p align="center"> *** UNDER CONSTRUCTION *** </p>
  
-WW4 is still in the very early stages of development. A public repository and wiki portal have been started up at this stage of development to address Intellectual Property and Governance issues from the start, and to have a clean way to work with our core developers from the start. Phase I and II of this project are documented in [Tolman (2025)](https://doi.org/10.25923/h7j3-1h25) and  [Tolman (2025)](https://doi.org/10.25923/0wyp-9f39), respectively. Check in to this portal regularly for the most recent updates.
+WW4 is still in the very early stages of development. A public repository and wiki portal have been started up at this stage of development to address Intellectual Property and Governance issues from the start, and to have a clean way to work with our core developers from the start. Phase I and II of this project are documented in [Tolman (2025)](https://doi.org/10.25923/h7j3-1h25) and  [Tolman (2026)](https://doi.org/10.25923/0wyp-9f39), respectively. Check in to this portal regularly for the most recent updates.
 
 <p align="center"> *** UNDER CONSTRUCTION *** </p>
 
