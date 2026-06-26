@@ -17,17 +17,17 @@ Thanks for for your interest in using or contributing to WAVEWATCH IV (WW4) and 
 
 ### 1. Introduction
 
-The code manager for WW4 will only accept contributions using the Developer's Certificate of Origin 1.1 located at [developercertificate.org](https://developercertificate.org) ("DCO"). The DCO is a legally binding statement asserting that you are the creator of your contribution, or that you otherwise have the authority to distribute the contribution, and that you are intentionally making the contribution available under the WW4 licence in the [LICENSE](https://github.com/NOAA-EMC/WW4/LICENSE.md) file.
+The code manager for WW4 will only accept contributions using the Developer's Certificate of Origin 1.1 located at [developercertificate.org](https://developercertificate.org) ("DCO"). The DCO is a legally binding statement asserting that you are the creator of your contribution, or that you otherwise have the authority to distribute the contribution, and that you are intentionally making the contribution available under the WW4 licence in the [LICENSE.md](https://github.com/NOAA-EMC/WW4/blob/develop/LICENSE.md) file.
 
 ### 2. Developer Certificate of Origin Process
 
-Before submitting contributing code to this repository for the first time, you'll need to sign a Developer Certificate of Origin (DCO) (see below). To agree to the DCO, add your name and email address to the [CONTRIBUTORS](https://github.com/NOAA-EMC/WW4/CONTRIBUTORS.md) file. At a high level, adding your information to this file tells us that you have the right to submit the work you're contributing and indicates that you consent to our treating the contribution in a way consistent with the license associated with WW4 (as described in [LICENSE](https://github.com/NOAA-EMC/WW4/LICENSE.md)).
+Before submitting contributing code to this repository for the first time, you'll need to sign a Developer Certificate of Origin (DCO) (see below). To agree to the DCO, add your name and email address to the [CONTRIBUTORS.md](https://github.com/NOAA-EMC/WW4/blob/develop/CONTRIBUTORS.md) file. At a high level, adding your information to this file tells us that you have the right to submit the work you're contributing and indicates that you consent to our treating the contribution in a way consistent with the license associated with WW4 (as described in [LICENSE.md](https://github.com/NOAA-EMC/WW4/blob/develop/LICENSE.md)).
 
 ### 3. Important Points
 
 Pseudonymous or anonymous contributions are permissible, but you must be reachable at the email address provided in the Signed-off-by line.
 
-If your contribution is significant, you are also welcome to add your name and copyright date to the source file header,and in the [CONTRIBUTORS](https://github.com/NOAA-EMC/WW4/CONTRIBUTORS.md) file in the main directory of the repository.
+If your contribution is significant, you are also welcome to add your name and copyright date to the source file header,and in the [CONTRIBUTORS.md](https://github.com/NOAA-EMC/WW4/blob/develop/CONTRIBUTORS.md) file in the main directory of the repository.
 
 U.S. Federal law prevents the government from accepting gratuitous services unless certain conditions are met. By submitting a pull request, you acknowledge that your services are offered without expectation of payment and that you expressly waive any future pay claims against the U.S. Federal government related to your contribution.
 
