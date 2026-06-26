@@ -24,7 +24,7 @@
   <br>
   [[Coding-Standards]] &nbsp; [[Documentation-Standards]]
   <br>
-  [[Automated-Testing]] &nbsp; [[Pull-Request-Checklist]]
+  [[Automated-Testing]] &nbsp; 
 </p>
 
 ---
