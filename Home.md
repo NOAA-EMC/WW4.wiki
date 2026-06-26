@@ -49,10 +49,6 @@ WW4 uses an ownership principle for contributions. In this context ownership ref
 
 Documentation is developed in parallel with the code, and will be released with the first formal code releases of WW4. 
 
-### Tools
- 
-There are no formal tools for WW4 yet. Once the first tools are released, a list of tools will be documented on the [Tools](Tools) page.
-
 # 
 <p align="right">
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
