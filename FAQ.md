@@ -27,7 +27,7 @@ Note that WAVEWATCH is originally an acronym, and should therefore always be ful
 
  - Tolman, H. L., 2025: _The WAVEWATCH III<sup>&reg;</sup> Software Modernization Project: Phase I report_, NOAA NCEP Office Note **525**, 30 pp. + Appendices,  DOI: [10.25923/h7j3-1h25](https://doi.org/10.25923/h7j3-1h25).
 
- - Tolman, H. L., 2026: _The WAVEWATCH IV TM Project: Phase II report_, NOAA NCEP Office Note, In Preparation, tentatively scheduled for publication in April.
+ - Tolman, H. L., 2026: _The WAVEWATCH IV TM Project: Phase II report_, NOAA NCEP Office Note 528, 30 pp. + Appendices, DOI:  [10.25923/0wyp-9f39](https://doi.org/10.25923/0wyp-9f39)
 
 ## How to cite WAVEWATCH in general
 
