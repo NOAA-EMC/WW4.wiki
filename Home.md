@@ -19,16 +19,15 @@ Check the [announcements section](https://github.com/NOAA-EMC/WW4/discussions/ca
 
 ## Running WAVEWATCH IV
 
-To help you run WW4, we will provide a [Quick Start Guide](https://github.com/NOAA-EMC/WW4/wiki/Quick-Start-for-Users) and a [User Guide](https://github.com/NOAA-EMC/WW4/wiki/User-Guide) as part of this wiki. These links will point to stub pages until the model is sufficiently mature for such pages to become relevant.
-Additional help can be obtained from the [FAQ page](FAQ), and from the broader community though our [discussion page](Discussions)
+To help you run WW4, we will provide a [Quick Start Guide](https://github.com/NOAA-EMC/WW4/wiki/Quick-Start-for-Users) and a [Documentation page](https://github.com/NOAA-EMC/WW4/wiki/Documentation) as part of this wiki. These links will point to stub pages until the model is sufficiently mature for such pages to become relevant. Additional help can be obtained from the [FAQ page](https://github.com/NOAA-EMC/WW4/wiki/FAQ), and from the broader community though our [discussion page](https://github.com/NOAA-EMC/WW4/discussions)
 
 ## Contributing to WAVEWATCH IV
 
-Those who want to contribute to WW4 should start with familiarizing themselves with running the model (see the previous section of this page and its four links). After that, familiarize yourself with the [Contributors Guide](Contributing).
+Those who want to contribute to WW4 should start with familiarizing themselves with running the model (see the previous section of this page and its four links). After that, familiarize yourself with the [Contributors Guide](https://github.com/NOAA-EMC/WW4/wiki/Contributing).
 
 ## Reporting issues and asking questions
 
-We are using the GitHub Discussion tool for this as described in the [Discussions](Discussions) page, or jump to the [Discussions](https://github.com/NOAA-EMC/WW4/discussions) space/link in the GitHub authoritative WW4 repository directly.
+We are using the [Github Discussions](https://github.com/NOAA-EMC/WW4/discussions) tool for this.
 
 ## And then some ….
 
