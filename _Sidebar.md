@@ -36,10 +36,6 @@
       <img src="https://github.com/NOAA-EMC/WW4/wiki/images/Quick-Start-for-Users.png" alt="Quick-Start-for-Users" height="25">
     </a>
    &nbsp;
-   <a href="https://github.com/NOAA-EMC/WW4/wiki/Discussions">
-      <img src="https://github.com/NOAA-EMC/WW4/wiki/images/Discussions.png" alt="Discussions" height="30">
-    </a>
-   &nbsp;
    <a href="https://github.com/NOAA-EMC/WW4/wiki/FAQ">
       <img src="https://github.com/NOAA-EMC/WW4/wiki/images/FAQ.png" alt="FAQ" height="30">
      </a>
