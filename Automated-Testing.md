@@ -24,13 +24,13 @@ WW4 will use a four-level software testing strategy, starting with the smallest 
 
 ## Implementation in WW4
 
-Generation of **Unit** and **Integration** tests can be automated up to a level by using Agentic AI for code development (e.g. [Jules](https://jules.google.com/) from Google, using the `ctest` environment adopted by WW4. Once **Unit** and **Integration** tests are present, they are automatically integrated in the GitHub workflow through  `test.yml` in the `.github/workflow` directory.
+Generation of **Unit** and **Integration** tests can be automated up to a level by using Agentic AI for code development (e.g. [Jules](https://jules.google.com/) from Google, using the `ctest` environment adopted by WW4. Once **Unit** (L1 )and **Integration** (L2) tests are present, they are automatically integrated in the GitHub workflow through `tests.yaml` in the `.github/workflow` directory.
 
-**Functional** and **Regression** tests have not yet been added to WW4.
+**Functional** (L3) and **Regression** (L4) tests have not yet been added to WW4.
 
 ## Examples
 
-**Unit** and **Integration** tests for C++ code are gathered in the `tests_L1_L2` directory of the repository. This directory includes a README file discussing how tests can be run interactively, and how they have been automated. Under this directory. A good but simple example of how unit tests are set up can be found in the file `ww4_utils/test_memory_utils.cpp` under this directory.
+**Unit** and **Integration** tests for C++ code are gathered in the `tests` directory of the repository. This directory includes a README file discussing how tests can be run interactively, and how they have been automated. 
 
 ### References
 
