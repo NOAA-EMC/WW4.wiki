@@ -4,13 +4,13 @@
 
 # Welcome to the WAVEWATCH IV<sup> TM</sup> portal!
 
-WAVEWATCH IV (commonly abbreviated as WW4<sup> TM</sup>) is a community wind wave modeling framework that includes the latest scientific advancements in the field of third-generation wind-wave modeling and dynamics. It is being developed as a software modernization project for WAVEWATCH III, and as such the next step in a nearly 4 decade journey of WAVEWATCH wind wave models. For a history of these models up to the present version III see [Tolman (2025)](https://doi.org/10.1175/BAMS-D-24-0223.1). For more info see the [About WW4 page](https://github.com/NOAA-EMC/WW4/wiki/About). For some technical information about the wiki page see the [About the wiki page](About-the-wiki).
+WAVEWATCH IV (commonly abbreviated as WW4<sup> TM</sup>) is a community wind wave modeling framework that includes the latest scientific advancements in the field of third-generation wind-wave modeling and dynamics. It is being developed as a software modernization project for WAVEWATCH III, and as such the next step in a nearly 4 decade journey of WAVEWATCH wind wave models. For a history of these models up to the present version III see [Tolman (2026)](https://doi.org/10.1175/BAMS-D-24-0223.1). For more info see the [About WW4 page](https://github.com/NOAA-EMC/WW4/wiki/About). For some technical information about the wiki page see the [About the wiki page](About-the-wiki).
 
 ## Present status of WAVEWATCH IV   
 
 <p align="center"> *** UNDER CONSTRUCTION *** </p>
  
-WW4 is still in the very early stages of development. A public repository and wiki portal have been started up at this stage of development to address Intellectual Property and Governance issues from the start, and to have a clean way to work with our core developers from the start. Phase I of this project is documented in [Tolman (2025)](https://doi.org/10.25923/h7j3-1h25). A Phase II report is under review, and is expected to be publised in April 2026. Check in to this portal for the most recent updates.
+WW4 is still in the very early stages of development. A public repository and wiki portal have been started up at this stage of development to address Intellectual Property and Governance issues from the start, and to have a clean way to work with our core developers from the start. Phase I and II of this project are documented in [Tolman (2025)](https://doi.org/10.25923/h7j3-1h25) and  [Tolman (2025)](https://doi.org/10.25923/0wyp-9f39), respectively. Check in to this portal regularly for the most recent updates.
 
 <p align="center"> *** UNDER CONSTRUCTION *** </p>
 
