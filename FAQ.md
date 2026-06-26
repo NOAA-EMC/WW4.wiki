@@ -42,7 +42,7 @@ No manuals have been published with WAVEWATCH and WAVEWATCH  II, and manuals are
 
  - WW3DG, 2019: _User Manual and System Documentation of WAVEWATCH III version 6.07, The WAVEWATCH III Development Group,_ Tech. Note, 326 pp. + Appendices, NOAA/NWS/NCEP/MMAB.
 
-Please consult the [TRADEMARK.md](/TRADEMARK.md) page on how to acknowledge the WAVEWATCH trademarks. 
+Please consult the [TRADEMARK.md](https://github.com/NOAA-EMC/WW4/blob/develop/TRADEMARK.md) page on how to acknowledge the WAVEWATCH trademarks. 
 Note that WAVEWATCH is originally an acronym, and should therefore always be fully capitalized.
 
 # 
