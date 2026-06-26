@@ -37,10 +37,15 @@ which will attempt to set up the environment including compilers and compile opt
 
 After the setup of WW4 is completed, the code can be compiled interactively by running the following two cmake commands
 
-` cmake -B build`
+`cmake -B build`
 
-` cmake --build build `
+`cmake --build build `
 
+## Cleaning up the repo
+
+It is sometimes handy te clean-up the entire clone to enforce a full re-compilation, for instance when compiler options are changed. This can be achieved by running
+
+`cmake --build build --target clean`
 
 ## And the some ....
 
