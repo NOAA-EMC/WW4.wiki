@@ -16,7 +16,7 @@ This page is intended to provide some additional technical information about the
 
  * This implies that the banners and logos in the repositories point directly to the wiki repo with an absolute URL. This means that some of the graphics in the .md files in the repo will not show if you work offline.
 
-  * We have found no easy way to have collaborators work with us on the wiki, since there seems to be no way to `fork` the wiki by itself. If you want to contribute to the wiki, please contact the [code managers](Home#Repositories-and-code-managers) or start a new issue in the [Discussions](Discussions) feature in the repository.
+  * We have found no easy way to have collaborators work with us on the wiki, since there seems to be no way to `fork` the wiki by itself. If you want to contribute to the wiki, please contact the [code managers](Home#Repositories-and-code-managers) or start a new issue in the [Discussions](https://github.com/NOAA-EMC/WW4/discussions) feature in the repository.
 
 
 # 
