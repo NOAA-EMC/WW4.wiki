@@ -20,11 +20,9 @@
 ---
 
 <p align="center">
-  [[Contributing]]
+  [[Contributing]] &nbsp; [[Coding-Standards]] 
   <br>
-  [[Coding-Standards]] &nbsp; [[Documentation-Standards]]
-  <br>
-  [[Automated-Testing]] &nbsp; 
+  [[Documentation-Standards]] &nbsp; [[Automated-Testing]]
 </p>
 
 ---
