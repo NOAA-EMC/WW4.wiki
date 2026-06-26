@@ -31,7 +31,7 @@ Note that WAVEWATCH is originally an acronym, and should therefore always be ful
 
 ## How to cite WAVEWATCH in general
 
-How WAVEWATCH is cited depends on where it is cited. If reference is made to the scientific and technological development associated with the model, it is common practice to use a foundational reference to the model. If results of the model are used, it is common practice to refer to the manual of the model version that is used (often together with the origins foundational reference). The following are considered to be the foundational references to WAVEWATCH and version II through IV.
+How WAVEWATCH is cited depends on where it is cited. If reference is made to the scientific and technological development associated with the model, it is common practice to use a foundational reference to the model. If results of the model are used, it is common practice to refer to the manual of the model version that is used (often together with the origins foundational reference). The following are considered to be the foundational references to the original WAVEWATCH and subsequent version II through IV.
 
  - Tolman, H. L., 1991: A third-generation model for wind waves on slowly varying, unsteady and inhomogeneous depths and currents. _J. Phys. Oceanogr._, **21**, 782-797.
  - Tolman, H. L., 1992:  Effects of numerics on the physics in a third-generation wind-wave model. _J. Phys. Oceanogr._, **22**, 1095-1111.
