@@ -19,7 +19,7 @@ Check the [announcements section](https://github.com/NOAA-EMC/WW4/discussions/ca
 
 ## Running WAVEWATCH IV
 
-To help you run WW4, we will provide a [Quick Start Guide](Quick-Start-for-Users) and a [User Guide](User-Guide) as part of this wiki. These links will point to stub pages until the model is sufficiently mature for such pages to become relevant.
+To help you run WW4, we will provide a [Quick Start Guide](https://github.com/NOAA-EMC/WW4/wiki/Quick-Start-for-Users) and a [User Guide](https://github.com/NOAA-EMC/WW4/wiki/User-Guide) as part of this wiki. These links will point to stub pages until the model is sufficiently mature for such pages to become relevant.
 Additional help can be obtained from the [FAQ page](FAQ), and from the broader community though our [discussion page](Discussions)
 
 ## Contributing to WAVEWATCH IV
