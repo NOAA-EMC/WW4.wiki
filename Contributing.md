@@ -82,7 +82,7 @@ Before you can contribute to WW4, you might want to try and run the model. If yo
 
 ## C: Submitting an Issue
 
-Issue with WW4 code and requests for WW4 code modifications are handled through our wiki page. For details, see the [Discussions](Discussions) page in this wiki.
+Issue with WW4 code and requests for WW4 code modifications are handled through our wiki page. For details, see the [GitHub discussions](https://github.com/NOAA-EMC/WW4/discussions) feature in the WW4 repository.
 
 ## D: Submitting Code
 
@@ -92,7 +92,7 @@ Issue with WW4 code and requests for WW4 code modifications are handled through 
 
 ### 1. Introduction
 
-If you want to contribute code to WW4, it is important to understand and follow the structure and workflow in this repository (section 2 below). Moreover, Git and GitHub represent a distributed repository approach, where you do not work in the authoritative repository (https://github.com/HendrikTolman-NOAA/WW4), but in a copy of this repository that you own. The interactions between your local repository and the authoritative repository is the second key aspect driving contributions to WW4 (section 3 below).
+If you want to contribute code to WW4, it is important to understand and follow the structure and workflow in this repository (section 2 below). Moreover, Git and GitHub represent a distributed repository approach, where you do not work in the authoritative repository (https://github.com/NOAA-EMC/WW4), but in a copy of this repository that you own. The interactions between your local repository and the authoritative repository is the second key aspect driving contributions to WW4 (section 3 below).
 
 ### 2. GitFlow
 
@@ -170,9 +170,9 @@ Finally you want to kep your `fork` on GitHub up to date with the authoratative 
 Once you have created your feature or bugfix branch as described above, a typical development cycle looks as follows. Always make sure you work from the directories associated with the branch you are working in (in your local `cloned` repository).
 
  * Work, Work , Work ….
-    - Make sure you incorporate [Coding Standards](Coding-Standards) and [Documentation Standards](Documentation-Standards), and set up the appropriate [Automated Testing](Automated-Testing) for your contributions. 
+    - Make sure you incorporate [Coding Standards](https://github.com/NOAA-EMC/WW4/wiki/Coding-Standards) and [Documentation Standards](https://github.com/NOAA-EMC/WW4/wiki/Documentation-Standards), and set up the appropriate [Automated Testing](https://github.com/NOAA-EMC/WW4/wiki/Automated-Testing) for your contributions. 
 
-   - Regularly execute the appropriate [Automated Testing](Automated-Testing) .
+   - Regularly execute the appropriate [Automated Testing](https://github.com/NOAA-EMC/WW4/wiki/Automated-Testing) .
 
 * Frequently commit your changes to the branch.
 
@@ -193,7 +193,7 @@ Once you have created your feature or bugfix branch as described above, a typica
 
 Once your project reaches maturity, reintegration in the main WW4 repository makes it available to everyone. This is done using a `Pull Request`.
 
-Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main code managers. Before you submit a pull request, make sure to verify if your changes satisfy our [checklist for a developer submitting pull requests](Pull-Request-Checklist). When you get to that point, follow the [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork) guidelines
+Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main code managers. Before you submit a pull request, make sure to fully fill out the template we provide. When you get to that point, follow the [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork) guidelines
 
 * Using your browser, navigate to the original repository you created your fork from.
 
