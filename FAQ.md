@@ -48,7 +48,12 @@ Note that WAVEWATCH is originally an acronym, and should therefore always be ful
 
 ## WW4 readiness for contributions
 
+There is code in the repository, so there are things you can contribute. In particular, if  you want to work on the present code, please let us know through the [Discussion](https://github.com/NOAA-EMC/WW4/discussions) and [Issues](https://github.com/NOAA-EMC/WW4/issues) feature of the repository. The code is not yet sufficiently mature for numerical or physical contributions, with the exception of starting to convert existing physics packages.
+
 ## Converting source terms from WW3
+
+Check [this wiki page](https://github.com/NOAA-EMC/WW4/wiki/Convert-source-terms-from-Ww3) for the procedures NWS is using to convert source terms from WW4 to WW4
+
 # 
 <p align="right">
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
