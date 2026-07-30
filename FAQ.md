@@ -52,7 +52,7 @@ There is code in the repository, so there are things you can contribute. In part
 
 ## Converting source terms from WW3
 
-Check [this wiki page](https://github.com/NOAA-EMC/WW4/wiki/Convert-source-terms-from-Ww3) for the procedures NWS is using to convert source terms from WW4 to WW4
+Check [this wiki page](https://github.com/NOAA-EMC/WW4/wiki/convert-source-terms-from-ww3) for the procedures NWS is using to convert source terms from WW4 to WW4
 
 # 
 <p align="right">
