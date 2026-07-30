@@ -13,11 +13,10 @@ General:
 - [How to cite WAVEWATCH IV<sup>TM</sup>](https://github.com/NOAA-EMC/WW4/wiki/FAQ#how-to-cite-wavewatch-iv)
 - [How to cite WAVEWATCH in general](https://github.com/NOAA-EMC/WW4/wiki/FAQ#how-to-cite-wavewatch-in-general)
 
-Placeholder:
+Contributing:
 
-- Placeholder
-
-##
+- [Is WW4 ready for my contributions?](https://github.com/NOAA-EMC/WW4/wiki/FAQ#ww4-readiness-for-contributions)
+- [How do I move my source terms from WW3 to WW4](https://github.com/NOAA-EMC/WW4/wiki/FAQ#converting-source-terms-from-ww3)
 
 ## How to cite WAVEWATCH IV<sup>TM</sup>
 
@@ -45,6 +44,11 @@ No manuals have been published with WAVEWATCH and WAVEWATCH  II, and manuals are
 Please consult the [TRADEMARK.md](https://github.com/NOAA-EMC/WW4/blob/develop/TRADEMARK.md) page on how to acknowledge the WAVEWATCH trademarks. 
 Note that WAVEWATCH is originally an acronym, and should therefore always be fully capitalized.
 
+##
+
+## WW4 readiness for contributions
+
+## Converting source terms from WW3
 # 
 <p align="right">
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
