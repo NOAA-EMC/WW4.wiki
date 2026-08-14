@@ -16,7 +16,13 @@
 
 The general maturity of the WW4 code base allows us to work on the first two major bullets nw, but not yet on the following bullets.
 
-We intend to add a progress table here once we have the first codes converted.,
+The table below shows the progress of the conversion of source terms from WW3 to WW4.
+
+<p align="center">
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/Sources_WW3_to_WW4.jpg" alt="WW3 to WW4 sources conversion " height="50" ; width="55">  
+ </p>
+
+
 # 
 <p align="right">
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/noaa_logo.gif" alt="NOAA Logo" height="50" ; width="55">  
