@@ -14,14 +14,12 @@
  - Merge the WW3 C++ code (single point subroutine) directly into the WW4 routine, so that all loops over space and spectra are in one routine.
  - Refactor and optimize WW4 (numerically) in realistic model layouts.
 
-The general maturity of the WW4 code base allows us to work on the first two major bullets nw, but not yet on the following bullets.
-
+The general maturity of the WW4 code base allows us to work on the first two major bullets now, but not yet on the following bullets.
 The table below shows the progress of the conversion of source terms from WW3 to WW4.
 
 <p align="center">
-  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/Sources_WW3_to_WW4.jpg" alt="WW3 to WW4 sources conversion " height="50" ; width="55">  
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/Sources_WW3_to_WW4.jpg" alt="WW3 to WW4 sources conversion ">  
  </p>
-
 
 # 
 <p align="right">
