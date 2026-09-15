@@ -18,34 +18,25 @@ Where `<version>` is the version number of the public release. Previous versions
 
 ## Get external libraries
 
-We intend to lean heavily on well-supported community libraries for WW4, moving away from more traditional locally supported  libraries from operational centers. Under consideration are `Kokkos`, `NetCDF`, `GRIB`, `Zarr`, and `YAML` libraries. 
-Following common practice in operations, we will use formal releases of these libraries only. Tentatively, we intend to keep local copies of these libraries to assure that library use does not interfere with off-line work on WW4.
+WW4 uses submodules for community software packages. To install these, run 
 
-## Using a preset configuration of WW4
+   * `git submodule update --init --recursive`
 
-One WW4 is mature, we will provide one-line options to compile WW4 in an established configuration. For now, we are keeping things simple by directly using CMake after an initial WW4 setup (see below)
-
-## Set up your model environment interactively
-
-To set up the compile environment interactively, go to the root directory of your clone and start the interactive setup of WW4 by running
-
-` ./tools/ww4_setup `
-
-which will attempt to set up the environment including compilers and compile options. After this command has been run once, the tools directory will be added to the search path in your default shell script setup, and the tool can be called without providing a directory path.
+Check the [README.md](https://github.com/NOAA-EMC/WW4/blob/develop/README.md) page in the root directory of the repository for more information on the community packages we use.
 
 ## Compile the code interactively
 
-After the setup of WW4 is completed, the code can be compiled interactively by running the following two cmake commands
+After you have made sure that `cmake` and your compilers are set up, the code can be compiled interactively by running the following two cmake commands
 
-`cmake -B build`
+   * `cmake -B build`
 
-`cmake --build build `
+   * `cmake --build build `
 
-## Cleaning up the repo
+It is sometimes handy to clean-up the entire clone to enforce a full re-compilation, for instance when compiler options are changed. This can be achieved by running
 
-It is sometimes handy te clean-up the entire clone to enforce a full re-compilation, for instance when compiler options are changed. This can be achieved by running
+   * `cmake --build build --target clean`
 
-`cmake --build build --target clean`
+Check the [README.md](https://github.com/NOAA-EMC/WW4/blob/develop/README.md) page in the root directory of the repository for more information using cmake.
 
 ## And the some ....
 
