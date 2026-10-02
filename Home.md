@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/WW__tools_banner.jpg" alt="WW4 banner" height="100">
+  <img src="https://github.com/NOAA-EMC/WW4/wiki/images/WW_tools_banner.jpg" alt="WW4 banner" height="100">
 </p>
 
 # Welcome to the WAVEWATCH IV<sup> TM</sup> portal!
