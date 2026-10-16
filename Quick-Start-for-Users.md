@@ -7,51 +7,119 @@
 Note: the information presented in this wiki page is also available in the [README.md](https://github.com/NOAA-EMC/WW4/blob/develop/README.md) file in the root directory of the repository. Due to the nature of code management, it is likely that the information in the README.md file is the most up-to-date information available.
 
 
+## Compilation and Environment Setup
 
+WAVEWATCH IV uses a standard CMake build system (v3.25+). All compilation is local to the active repository clone. The build process does not modify the user's interactive shell environment or profile scripts.
 
+### 1. Cloning the Repository and Git Submodules
 
+WAVEWATCH IV treats third-party dependencies (`yaml-cpp` and `googletest`) as Git submodules located within the `externals/` directory rather than requiring system-installed packages or external downloads:
+- `externals/yaml-cpp` (version 0.8.0) - Configuration file parsing
+- `externals/googletest` (version 1.14.0) - C++ unit testing framework (included when `WW4_ENABLE_TESTING=ON`)
 
+CMake integrates these submodules directly into the build system using `add_subdirectory`, building them in-tree from source. This ensures self-contained, reproducible, and offline-friendly builds without external system library requirements.
 
+When cloning the repository, include submodules using:
+```bash
+git clone --recursive https://github.com/NOAA-EMC/WW4.git
+```
 
-## Getting the code
+If the repository was already cloned without `--recursive`, initialize and update the submodules using:
+```bash
+git submodule update --init --recursive
+```
 
-Even before WW4 is a mature wave model, you can download the present code from GitHub, by making your own local clone from the repository.
+### 2. Setting up the Compile Environment
 
-   * `git clone https://github.com/NOAA-EMC/WW4 `
+You can specify the C++ compiler either by exporting the `CXX` environment variable or by passing `-DCMAKE_CXX_COMPILER` directly to CMake, depending on the target system hardware and software configuration.
 
-Once there is a stable public release, and you are interested in using rather than developing the model, we recommend that you clone the most recent public release.
+#### On Linux (GCC, Clang, or Intel LLVM):
+```bash
+# Using GCC via environment variable
+export CXX=g++
+cmake -B build -S . -DCMAKE_BUILD_TYPE=Release
 
-   * `git clone -b <version> https://github.com/NOAA-EMC/WW4 `
+# Using Clang explicitly via CMake argument
+cmake -B build -S . -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_BUILD_TYPE=Release
 
-Where `<version>` is the version number of the public release. Previous versions of WAVEWATCH provided an installation option using a single `tar` file. At this time we are not sure if we will provide that service for WW4, as we consider the `tar` distribution to be outdate technology.
+# Using Intel LLVM (icpx)
+export CXX=icpx
+cmake -B build -S . -DCMAKE_BUILD_TYPE=Release
+```
 
-## Get external libraries
+#### On macOS (Apple Clang or Homebrew LLVM/GCC):
+Ensure Xcode Command Line Tools are installed (`xcode-select --install`) or Homebrew compilers are available:
+```bash
+# Using default Apple Clang
+cmake -B build -S . -DCMAKE_BUILD_TYPE=Release
 
-WW4 uses submodules for community software packages. To install these, run 
+# Using Homebrew GCC or LLVM
+export CXX=/opt/homebrew/bin/g++-13
+cmake -B build -S . -DCMAKE_BUILD_TYPE=Release
 
-   * `git submodule update --init --recursive`
+# Or specifying Homebrew LLVM explicitly via CMake argument
+cmake -B build -S . -DCMAKE_CXX_COMPILER=/opt/homebrew/opt/llvm/bin/clang++ -DCMAKE_BUILD_TYPE=Release
+```
 
-Check the [README.md](https://github.com/NOAA-EMC/WW4/blob/develop/README.md) page in the root directory of the repository for more information on the community packages we use.
+### 3. Compiler and Build Options
 
-## Compile the code interactively
+WW4 supports standard CMake build configuration flags:
 
-After you have made sure that `cmake` and your compilers are set up, the code can be compiled interactively by running the following two cmake commands
+- **Build Type (`-DCMAKE_BUILD_TYPE`):** Set to `Release`, `Debug`, `RelWithDebInfo`, or `MinSizeRel`. Default is `Release`.
+  ```bash
+  cmake -B build -S . -DCMAKE_BUILD_TYPE=Release
+  ```
+- **Strict Compiler Warnings (`-DWW4_STRICT_WARNINGS=ON|OFF`):** Enables strict compiler warnings (`-Wall -Wextra -Wpedantic -Werror` / `/W4 /WX`) with appropriate suppressions for external dependencies on supported compilers. Default is `OFF`.
+  ```bash
+  cmake -B build -S . -DWW4_STRICT_WARNINGS=ON
+  ```
+- **Sanitizers (`-DWW4_USE_SANITIZERS=ON|OFF`):** Enables AddressSanitizer (ASan) and UndefinedBehaviorSanitizer (UBSan). Default is `OFF`.
+  ```bash
+  cmake -B build -S . -DWW4_USE_SANITIZERS=ON
+  ```
+- **Enable/Disable Testing (`-DWW4_ENABLE_TESTING=ON|OFF`):** Controls whether GoogleTest submodules and test targets are included in the build system. Default is `ON`.
+  ```bash
+  # For operational builds without testing components:
+  cmake -B build_ops -S . -DWW4_ENABLE_TESTING=OFF
+  cmake --build build_ops
+  ```
 
-   * `cmake -B build`
+### 4. Building the Project
 
-   * `cmake --build build `
+Standard development build (includes tests):
+```bash
+# Configure build
+cmake -B build -S . -DCMAKE_BUILD_TYPE=Release
 
-It is sometimes handy to clean-up the entire clone to enforce a full re-compilation, for instance when compiler options are changed. This can be achieved by running
+# Build executables and libraries
+cmake --build build
+```
 
-   * `cmake --build build --target clean`
+### 5. Operational Builds (Disabling Testing)
 
-Check the [README.md](https://github.com/NOAA-EMC/WW4/blob/develop/README.md) page in the root directory of the repository for more information using cmake.
+For operational environments, testing dependencies and test executables can be completely disabled using the `-DWW4_ENABLE_TESTING=OFF` flag:
+```bash
+cmake -B build_ops -S . -DWW4_ENABLE_TESTING=OFF
+cmake --build build_ops
+```
+When `WW4_ENABLE_TESTING=OFF`, GoogleTest dependencies and test targets are completely skipped during build configuration and execution.
 
-## And the some ....
+### 6. Cleaning Build Artifacts
 
-We will be regularly updating the [FAQs page](FAQ) with answers to common questions.
+To remove compiled object files, static libraries, and executables (including unit test executables located in `build/bin/`) generated during a build:
+```bash
+# Clean built object files, libraries, and executables target-by-target
+cmake --build build --target clean
+```
 
-For information on contributing to WW4, please see the [Contributing to WW4](Contributing) page.
+To perform a complete clean and remove all generated build directories and executable output folders:
+```bash
+# Remove build tree directory completely
+rm -rf build
+
+# Remove files in standalone executable directory if present
+rm -rf exe/*
+```
 
 # 
 <p align="right">
