@@ -4,6 +4,15 @@
 
 # WW4 Quick Start Guide (for users) 
 
+Note: the information presented in this wiki page is also available in the [README.md](https://github.com/NOAA-EMC/WW4/blob/develop/README.md) file in the root directory of the repository. Due to the nature of code management, it is likely that the information in the README.md file is the most up-to-date information available.
+
+
+
+
+
+
+
+
 ## Getting the code
 
 Even before WW4 is a mature wave model, you can download the present code from GitHub, by making your own local clone from the repository.
