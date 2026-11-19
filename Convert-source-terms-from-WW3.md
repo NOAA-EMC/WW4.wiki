@@ -18,7 +18,7 @@ Note that this is the second version of the suggested transition workflow, updat
     - Refactor the one-point code for improved coherences and reduced software coupling. This should also address removing indirect addressing from most of the code.
     - Bring the one-point model into the main routine so that the code has all three loops (space, wavenumber, direction) in a single code for later optimization.
     Bring the code into the base WW4 data structure.
-   - Optimize WW4 (numerically) in realistic model layouts.
+    - Optimize WW4 (numerically) in realistic model layouts.
 
 The table below shows the progress of the conversion of source terms from WW3 to WW4.
 
