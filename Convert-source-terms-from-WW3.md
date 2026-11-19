@@ -4,17 +4,22 @@
 
 ## We are starting to convert source term code from WW3 to WW4. NWS and others are (tentatively) using the following procedures:
 
- - Create a single point version of the physics package as a C++ plug-in to WW3, validate using the time limited growth regression tests. This needs to be a pure subroutine with all information that is needed passed in through the parameter list / interface.
- -  Consider using the established testing environment for refactoring this code for:
-    - Removing computational approaches less suitable for the modern code architecture, such as indirect addressing and expanded computation spaces in the DIA and GMD.
-   - Start systematic refactoring to increase coherence and reduce numerical coupling.
- - Move the WW3 code directly into the WW4 source term template, by having the source term routine called in a loop over the spatial grid points.
-    - Set up source term parameter settings using the WW4 YAML approach.
-    - Set up all data motion through the standard source term interface.
- - Merge the WW3 C++ code (single point subroutine) directly into the WW4 routine, so that all loops over space and spectra are in one routine.
- - Refactor and optimize WW4 (numerically) in realistic model layouts.
+Note that this is the second version of the suggested transition workflow, updated November 19, 2026.
 
-The general maturity of the WW4 code base allows us to work on the first two major bullets now, but not yet on the following bullets.
+ - Create a single point version of the physics package as a C++ plug-in to WW3
+    - Validate that the Frotran and C++ codes yield the same results in time and fetch limited growth tests in WW3
+    - This needs to be a pure subroutine with all information that is needed passed in through the parameter list / interface.
+    - No refactoring of the code at this time, as we want to use this as a reference back to WW3 in the WW4 code (see below)
+  - Move this code to WW4 without further integration in the model as a starting point of a code that has been validated before use in WW4.
+  - Build a 'legacy' driver around the single-point WW3 code as a first and reference integration of WW3 physics in WW4. This should include processing of physics options though the WW4 YAML approach.
+   - The legacy version of WW4 should become a functional wave model for which we can transfer WW3 regression test as Level 4 WW4 functional tests in the CI-CD workflow.
+  - Use the legacy code as a starting point for the code optimized for WW4 by building the target source term code, starting from a (functional) duplicate of the legacy driver for the source term option considered. The refactoring to create an optimized code version for WW4 is intended to have the following steps
+    - Duplicate the legacy version. Keep the legacy version for benchmarking efficiency improvements and code validity. Use the duplicate as a starting point for code refactoring.
+    - Refactor the one-point code for improved coherences and reduced software coupling. This should also address removing indirect addressing from most of the code.
+    - Bring the one-point model into the main routine so that the code has all three loops (space, wavenumber, direction) in a single code for later optimization.
+    Bring the code into the base WW4 data structure.
+   - Optimize WW4 (numerically) in realistic model layouts.
+
 The table below shows the progress of the conversion of source terms from WW3 to WW4.
 
 <p align="center">
