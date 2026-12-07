@@ -4,13 +4,14 @@
 
 ## We are starting to convert source term code from WW3 to WW4. NWS and others are (tentatively) using the following procedures:
 
-Note that this is the second version of the suggested transition workflow, updated November 19, 2026.
+Note that this is the third version of the suggested transition workflow, updated December 7, 2026.
 
  - Create a single point version of the physics package as a C++ plug-in to WW3
-    - Validate that the Frotran and C++ codes yield the same results in time and fetch limited growth tests in WW3
+    - Validate that the Fortran and C++ codes yield the same results in time and fetch limited growth tests in WW3
     - This needs to be a pure subroutine with all information that is needed passed in through the parameter list / interface.
     - No refactoring of the code at this time, as we want to use this as a reference back to WW3 in the WW4 code (see below)
-  - Move this code to WW4 without further integration in the model as a starting point of a code that has been validated before use in WW4.
+- We are likely to find some bugs in WW3 as we work through translating code. Assess which bugs will need to be fixed in WW3 in general, and for consistency between WW3 and WW4 (we rather not port bugs).
+- Move this code to WW4 without further integration in the model as a starting point of a code that has been validated before use in WW4.
   - Build a 'legacy' driver around the single-point WW3 code as a first and reference integration of WW3 physics in WW4. This should include processing of physics options though the WW4 YAML approach.
    - The legacy version of WW4 should become a functional wave model for which we can transfer WW3 regression test as Level 4 WW4 functional tests in the CI-CD workflow.
   - Use the legacy code as a starting point for the code optimized for WW4 by building the target source term code, starting from a (functional) duplicate of the legacy driver for the source term option considered. The refactoring to create an optimized code version for WW4 is intended to have the following steps
