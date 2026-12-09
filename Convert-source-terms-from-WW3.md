@@ -20,7 +20,7 @@ Note that this is the third version of the suggested transition workflow, update
   - Remove the on-point structure by re-organizing the loops.
   - Optimize WW4 (numerically) in realistic model layouts.
 
-The table below shows the progress of the conversion of source terms from WW3 to WW4.
+The table below shows the progress of the conversion of source terms from WW3 to WW4. You can also follow the progress in the [ASSESSMENT.MD](https://github.com/HendrikTolman-NOAA/WW3/blob/FT-WW3-C++-conversion-for-WW4/ASSESSMENT.md) page in Hendrik's Fortran to C++ conversion branch.
 
 <p align="center">
   <img src="https://github.com/NOAA-EMC/WW4/wiki/images/Sources_WW3_to_WW4.jpg" alt="WW3 to WW4 sources conversion ">  
